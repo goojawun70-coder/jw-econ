@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-01</title>
+<meta name="description" content="美 AI·반도체주 강세와 11월 수출 호조에 코스피가 1.21% 추가 상승한 5,284.58을 기록, 4거래일 연속 상승(누적 +12.5%)을 이어갔다 — 다만 젠슨 황 의회청문회 경계심에 장중 고점(5,393) 대비 상승분을 일부 반납했다. 모건스탠리는 메모리 가격 둔화를 이유로 코스피 내년 목표치를 9,000에서 7,000으로 하향했다. 한미반도체·Marvell(인기테마), 이마트·Kroger(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Brief</div>
+    <h1>美 AI·반도체주 강세에 코스피 4거래일 연속 상승 — 5,284.58</h1>
+    <div class="date">2026년 12월 1일 화요일 · 11월 수출 호조 겹호재, 젠슨 황 청문회 경계에 상승분 일부 반납</div>
+    <p class="thesis">코스피는 전일 대비 1.21%(63.41p) 오른 5,284.58에 마감하며 11/26부터 4거래일 연속 상승(누적 +12.5%)을 이어갔다. 간밤 美 증시에서 AI·메모리 반도체 관련주가 강세를 보인 데다 11월 국내 수출 지표가 호조를 보이며 대형주 투자심리를 자극했고, 외국인은 9,597억원을 순매수했다. 다만 장중 한때 5,393.06까지 오른 뒤 단기 급등에 따른 차익실현과 젠슨 황 엔비디아 CEO의 美 의회청문회를 앞둔 경계심에 상승분 일부를 반납했다 — 개인(-1조 3,879억원)·기관(-4,415억원)은 순매도했다. 코스닥은 0.66% 내린 731.72로 마감했다. 한편 모건스탠리는 2028년부터 메모리 가격 상승세가 둔화할 수 있다며 코스피 내년 말 목표치를 9,000에서 7,000으로 하향했다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>코스피 4거래일 연속 상승 — 美 AI·반도체 강세 + 11월 수출 호조</strong>
+      <p>국제뉴스·머니투데이 등에 따르면 코스피는 간밤 美 증시의 AI·메모리 반도체 관련주 강세와 11월 국내 수출 지표 호조에 힘입어 1.21% 오른 5,284.58에 마감했다. 외국인이 9,597억원을 순매수하며 지수를 견인했으나, 장중 5,393.06까지 올랐던 지수는 단기 급등 부담에 따른 차익실현과 젠슨 황 엔비디아 CEO의 美 의회청문회를 앞둔 경계심리로 상승분 일부를 반납했다. 코스피는 11/26 이후 4거래일간 누적 12.5% 상승했지만 5,300선 안착에는 실패했다.</p>
+      <span class="src">국제뉴스, 머니투데이, 비즈니스펜 2026-12-01</span>
+    </div>
+    <div class="news-item">
+      <strong>모건스탠리, 코스피 내년 목표치 9,000 → 7,000 하향 — 메모리 가격 둔화 전망</strong>
+      <p>글로벌 투자은행 모건스탠리는 2028년부터 메모리 가격 상승세가 둔화할 수 있다는 전망을 근거로 코스피 내년 말 목표치를 기존 9,000에서 7,000으로 낮췄다. 최근 두 달간 코스피 상승을 주도한 메모리 반도체 슈퍼사이클 서사에 대한 첫 주요 IB의 경계 신호로 해석된다.</p>
+      <span class="src">한국경제, 국제뉴스 2026-12-01</span>
+    </div>
+    <div class="news-item">
+      <strong>OPEC+ 내부 갈등 노출 — 이라크 탈퇴 검토설, 사우디 에너지장관이 진화</strong>
+      <p>로이터에 따르면 이라크가 사우디와의 쿼터 갈등으로 OPEC 탈퇴를 검토 중이라는 보도가 나왔으나, 사우디 에너지장관 압둘아지즈 빈 살만 왕자는 CNBC에 "OPEC은 깨지지 않는다"고 선을 그었다. 이라크는 자국 쿼터를 하루 590만 배럴로 상향해달라고 OPEC과 별도 협의 중이다 — 이란戰으로 그룹의 시장 안정 능력이 시험받고 있다는 평가가 나온다(WSJ).</p>
+      <span class="src">Reuters, CNBC, WSJ 2026-12-01</span>
+    </div>
+    <div class="news-item">
+      <strong>유가, 11월 약 20% 하락 — 6월 이후 첫 월간 손실 확정 속 화요일은 호르무즈 리스크로 반등</strong>
+      <p>stockanalysis.com·CNBC에 따르면 Brent·WTI는 11월 한 달간 약 20% 하락하며 4개월 연속 월간 상승 흐름을 끝내고 6월 이후 첫 월간 손실을 기록했다 — OPEC+가 2027년 전체 산유량 결정을 내년 6월로 연기한 영향이 크다. 다만 화요일인 오늘은 호르무즈 해협 유조선 공격과 사우디 에너지 인프라 공격 우려가 다시 부각되며 반등하고 있다(WSJ, Reuters).</p>
+      <span class="src">Stock Analysis, CNBC, WSJ, Reuters 2026-12-01</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,284.58</td><td class="chg up">+1.21%</td><td class="plain">개인 -13,879억원, 외국인 +9,597억원, 기관 -4,415억원</td></tr>
+          <tr><td>코스닥</td><td>731.72</td><td class="chg down">-0.66%</td><td class="plain">개인 -412억원, 외국인 +1,463억원, 기관 -1,025억원</td></tr>
+          <tr><td>다우 (11/30 마감)</td><td>51,030</td><td class="chg down">-0.03%</td><td class="plain">DIA 환산 — 오늘 프리마켓 +0.23%</td></tr>
+          <tr><td>S&amp;P500 (11/30 마감)</td><td>7,369</td><td class="chg up">+0.63%</td><td class="plain">SPY 환산 — 오늘 프리마켓 +0.28%</td></tr>
+          <tr><td>나스닥 (11/30 마감)</td><td>24,522</td><td class="chg up">+1.33%</td><td class="plain">ONEQ 환산 — 美 증시 개장 전</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">코스피·코스닥은 오늘 실시간 거래 결과를 그대로 반영한다. 美 3대지수는 월요일(11/30) 확정 마감치가 최신이며, 다우·S&amp;P500 프리마켓은 소폭 상승 중이다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">21.2</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 21.20(전일比 -3.46%, -0.76pt)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 월요일 21.96으로 확정 마감한 뒤 오늘도 추가로 내려오며 '안정' 등급(20 미만) 진입이 머지않았다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (하나은행, 12/1 19:12 KST 실시간)</dt><dd>1,326.40원 (-0.05%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 11/30 마감)</dt><dd>$332.15 (-0.67%); 오늘 프리마켓 $334.50(+0.71%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 11/30 마감)</dt><dd>$137.47 (-0.22%); 오늘 프리마켓 $138.41(+0.68%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 거의 보합세를 보였다. 금은 달러 강세·Fed 긴축 기대에 월요일 소폭 내렸으나, 금·유가 모두 오늘 호르무즈 해협 리스크 부각에 프리마켓에서 반등하고 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>한미반도체</b> — 컨센서스 목표주가 240,000원(2개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Marvell</b> — 컨센서스 목표주가 $285.94(43명 애널리스트 평균, +97.30% 상승여력), 투자의견 Strong Buy.</li>
+      <li style="padding-left:0;"><b>이마트</b> — 컨센서스 목표주가 83,273원(11개 기관 평균), 투자의견 3.82(Buy).</li>
+      <li style="padding-left:0;"><b>Kroger</b> — 컨센서스 목표주가 $70.96(25명 애널리스트 평균, +5.82% 상승여력), 투자의견 Buy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">한미반도체</span><span class="stock-code mono">042700</span></div>
+        <div class="stock-price mono">174,700원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (오늘 거래범위 166,400~180,900원; 장마감 후 NXT 174,700원 +4.05%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">반도체 장비(HBM)</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 코스피 상승을 이끈 美 AI·반도체 강세 테마의 국내 대표 수혜주(HBM 본더 장비)로, 이 테마를 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">16조 6,510억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">60.80배 · 17.89배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">7.61%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">240,000원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>AI 서버·데이터센터 투자 확대에 따른 HBM 수요 증가로 2.5D 패키징 시장에 진출했고, 6-SIDE INSPECTION 장비로 수율 향상이 기대된다(FnGuide)</li>
+        <li>글로벌 주요 AI 반도체 기업에 수직통합제조(VIM) 시스템 기반 장비를 공급하며 TC 본딩 공정 중요성이 부각되고 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>2026년 상반기 연결 매출액 -7.7%, 영업이익 -11.0%로 반도체 장비 산업 특유의 경기 민감도에 설비투자 조정 영향을 받았다</li>
+        <li>PER 60.80배(2026E)·PBR 17.89배로 밸류에이션 부담이 크며, 52주 최고가(426,000원) 대비 현재가는 59% 낮은 수준이다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 유의.</b> HBM·2.5D 패키징 성장 스토리는 유효하나, 높은 밸류에이션과 반도체 장비 업황의 경기 민감도를 함께 고려해야 한다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Marvell</span><span class="stock-code mono">NASDAQ:MRVL</span></div>
+        <div class="stock-price mono">$144.93<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (11/30 종가, +3.12%; 프리마켓 $149.00 +2.81%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">AI 커스텀 반도체·네트워킹</span></div>
+      <p class="why"><b>선정 이유</b> — 한미반도체와 짝을 이루는 美 AI 커스텀칩·네트워킹 기업으로, 오늘(화) 장마감 후 3분기 실적 발표를 앞둔 핵심 반도체 이벤트라 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$127.25B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">48.69배 · 25.69배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Strong Buy(43명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$285.94(+97.30%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $9.45B(+30.6%)로 AI 데이터센터용 커스텀 실리콘·네트워킹 수요가 성장을 견인하고 있으며, 간밤 Micron·Sandisk와 함께 강세를 보였다(TipRanks)</li>
+        <li>Stifel은 "AI 데이터센터는 엔비디아 프로세서 외에도 커스텀칩과 데이터 이동 부품이 필요하다"며 Marvell·Credo를 핵심 수혜주로 꼽았다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>Invezz(12/1)는 "오늘 장마감 후 실적 발표에서 ±11%의 주가 변동성이 예상된다"고 전했다 — $115억 규모 Lumentum 인수 발표 후 한 달간 26.2% 급락한 바 있다</li>
+        <li>Morgan Stanley($300→$196)·Cantor Fitzgerald($225→$200) 등 다수 기관이 실적발표를 앞두고 목표가를 하향했다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 유의.</b> AI 커스텀칩 수요 확대와 Strong Buy 컨센서스는 견고하나, 오늘 밤 실적 발표가 주가에 큰 변동성을 가져올 수 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">이마트</span><span class="stock-code mono">139480</span></div>
+        <div class="stock-price mono">64,500원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (오늘 거래범위 63,800~65,400원; 장마감 후 NXT 64,500원 -0.77%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">유통(대형마트)</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 코스피 상승을 이끈 AI·반도체 테마와 무관하게 저PBR 매력으로 거론되는 국내 대표 유통기업으로, 비인기 업종의 전형을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">1조 7,562억원</div></div>
+        <div class="f"><div class="k">PER(2025A) · PBR</div><div class="v">13.21배 · 0.16배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">22.36%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">83,273원(3.82)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>IBK투자(11/13)는 "놀라운 본업(지속적)"이라고 평가했으며, 트레이더스(창고형 할인매장) 신규 오픈과 스타필드마켓 등 지역 거점 쇼핑센터 확대로 신성장 동력을 육성하고 있다(FnGuide)</li>
+        <li>PBR 0.16배로 업종PER(30.73배) 대비도 현저히 저평가 구간이며, 현금배당수익률도 3.85%로 양호하다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>2026년 상반기 연결 매출액 -1.5%, 영업이익 -25.2%, 당기순이익 적자전환 — 대형마트 점포 구조조정과 대외 불확실성으로 영업환경이 어려웠다(FnGuide)</li>
+        <li>하나증권(11/12)은 "커지는 계열사 불확실성"을 지적했고, 다수 기관이 11월 중 목표가를 큰 폭 하향(LS -25.22%, 한화투자 -33.00%)했다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 저PBR·본업 경쟁력은 긍정적이나, 계열사 불확실성과 수익성 악화가 발목을 잡고 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Kroger</span><span class="stock-code mono">NYSE:KR</span></div>
+        <div class="stock-price mono">$67.06<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (11/30 종가, -3.32%, 시장마감)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">식료품 유통(그로서리)</span></div>
+      <p class="why"><b>선정 이유</b> — 이마트와 짝을 이루는 美 대표 식료품 유통기업으로, AI 랠리 장세에서 오히려 소외되는 방어주의 역설을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$39.60B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">38.97배 · 12.49배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(25명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$70.96(+5.82%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $149.33B(+1.6%)로 안정적인 성장을 이어가고 있으며, JPMorgan·UBS가 최근 목표가를 각각 $72로 상향했다</li>
+        <li>$50억 규모 고객가치 투자와 약 $40억 연간 비용절감을 통해 2029년까지 매출 성장률 3%·EPS 성장률 7~11%를 목표로 하는 3개년 계획을 발표했다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>MarketWatch(11/24)는 "엔비디아의 폭등이 Tyson Foods·General Mills 등 방어주로 꼽히던 소비재주를 S&amp;P500 최대 하락 종목으로 만들었다"고 지적 — Kroger도 11/30 -3.32% 하락하며 비슷한 압력을 받았다</li>
+        <li>3,000명 규모의 美 본사 인력 구조조정을 진행 중이며, 12/3 3분기 실적 발표를 앞두고 있다(New York Post)</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 안정적 매출과 비용절감 계획은 긍정적이나, AI 랠리 국면에서 방어주 전반이 소외되는 역풍과 구조조정 부담이 상존한다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">오늘 밤</span><span>Marvell 3분기 실적 발표(장마감 후) — ±11% 주가 변동성 예상, AI 반도체 섹터 전반의 바로미터</span></li>
+      <li><span class="when mono">12/3(목)</span><span>Kroger 3분기 실적 발표 — 美 소비재·그로서리 업황 점검</span></li>
+      <li><span class="when mono">이번 주</span><span>젠슨 황, 美 의회청문회 출석 예정 — 오늘 코스피 상승분 반납의 직접 원인, 추가 헤드라인 리스크</span></li>
+      <li><span class="when mono">진행 중</span><span>VIX의 '안정' 등급(20 미만) 복귀 여부 — 현재 21.20으로 '경계' 등급 하단에서 빠르게 하락 중</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-01</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
