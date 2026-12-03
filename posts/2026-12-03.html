@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-03</title>
+<meta name="description" content="美 고용·제조업 지표 호조와 AI 데이터센터 전력수요 기대에 코스피가 3.17% 급등한 5,518.27을 기록, 6거래일 연속 상승을 이어갔다. 두산에너빌리티는 12%대 폭등. 반면 VIX는 아시아 증시 랠리와 동시에 9.52% 급등하며 '경계' 등급으로 복귀하는 역설적 움직임을 보였다. 호르무즈 해협 리스크 3일째로 유가도 상승. 두산에너빌리티·Broadcom(인기테마), 한국전력·Duke Energy(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Brief</div>
+    <h1>美 고용·제조업 지표 호조에 코스피 6거래일 연속 상승 — 5,518.27</h1>
+    <div class="date">2026년 12월 3일 목요일 · 두산에너빌리티 12%대 폭등, VIX는 역설적으로 9.52% 급등해 '경계' 등급 복귀</div>
+    <p class="thesis">코스피는 전일 대비 3.17%(169.41p) 급등한 5,518.27에 마감하며 11/26부터 6거래일 연속 상승을 이어갔다. 간밤 美 10월 JOLTS 구인건수가 774만 건(2024년 5월 이후 최대)으로 예상을 상회하고 11월 ISM 제조업 PMI도 55.4로 예상을 웃돌며 경기 연착륙 기대와 위험선호가 확산됐다. 외국인(+6,768억원)·기관(+6,848억원) 모두 순매수하며 상승 종목이 732개로 하락(147개)을 압도하는 전형적 전 종목군 강세장이었다 — AI 데이터센터 전력수요 기대를 업은 두산에너빌리티는 하루 만에 12.32% 폭등했다. 코스닥도 3.27% 오른 756.13으로 마감했다. 다만 VIX는 전일 종가 18.38에서 9.52% 급등한 20.13으로 아시아 증시 랠리와 동시에 '경계' 등급에 재진입하는 역설적 움직임을 보였다 — CNBC는 이를 "VIX가 40년 만에 처음 보인 현상"이라는 헤드라인으로 다뤘다. 호르무즈 해협 리스크는 3일째 이어지며 유가도 추가 상승했다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>코스피 6거래일 연속 상승, +3.17% 급등 — 전 종목군 강세</strong>
+      <p>코스피는 美 고용·제조업 지표 호조에 위험선호가 살아나며 3.17% 오른 5,518.27에 마감, 11/26 이후 6거래일 연속 상승을 이어갔다. 상승 종목이 732개로 하락(147개)을 크게 앞서는 전 종목군 강세였으며, 외국인·기관이 각각 6,768억원·6,848억원을 순매수했다. 두산에너빌리티는 AI 데이터센터 전력수요 기대감에 하루 만에 12.32% 폭등했다. 코스닥도 3.27% 오른 756.13으로 마감했다.</p>
+      <span class="src">국내 증권가 종합 2026-12-03</span>
+    </div>
+    <div class="news-item">
+      <strong>美 JOLTS·ISM 제조업 모두 예상 상회 — 경기 연착륙 기대 강화</strong>
+      <p>stockanalysis.com에 따르면 美 10월 JOLTS 구인건수는 774만 건으로 전월 대비 21만 4천 건 증가, 2024년 5월 이후 최대치를 기록하며 예상(740만 건)을 상회했다. 11월 ISM 제조업 PMI도 전월 55.5에서 55.4로 소폭 내렸지만 예상(55.0)을 웃돌며 신규주문·고용이 모두 개선됐다. 12/11 FOMC를 앞두고 경기 연착륙 기대가 강화되는 모습이다.</p>
+      <span class="src">Stock Analysis 2026-12-02</span>
+    </div>
+    <div class="news-item">
+      <strong>VIX, 아시아 증시 랠리와 동시에 9.52% 급등 — "40년 만의 이례적 현상"</strong>
+      <p>CNBC에 따르면 VIX는 전일 종가 18.38에서 9.52% 급등한 20.13을 기록하며 '경계' 등급(20 이상)에 재진입했다. CNBC는 이를 "VIX가 40년 만에 처음 보인 현상"이라는 헤드라인으로 보도했는데(세부 내용 미확인), 아시아 증시가 큰 폭 상승한 것과 동시에 美 공포지수가 급등하는 역설적 디커플링이 나타난 점이 눈에 띈다. 12/5(금) 고용보고서와 12/11 FOMC를 앞둔 헤지 수요가 반영된 것으로 해석된다.</p>
+      <span class="src">CNBC 2026-12-02~03</span>
+    </div>
+    <div class="news-item">
+      <strong>호르무즈 해협 리스크 3일째 — 이라크 가스전 드론 공격까지 겹쳐 유가 상승</strong>
+      <p>Reuters·Bloomberg에 따르면 유가는 호르무즈 해협 인근 유조선 공격이 사흘째 이어지며 상승세를 지속했다. 이라크 Khor Mor 가스전도 드론 공격으로 가동이 중단된 상태라 지역 공급 불안이 가중되고 있다. 다만 美 원유 재고가 4주 연속 증가(11/27 주간 +330만 배럴)하고 있어 랠리의 상단은 제한적이라는 평가도 나온다.</p>
+      <span class="src">Reuters, Bloomberg, WSJ 2026-12-03</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,518.27</td><td class="chg up">+3.17%</td><td class="plain">개인 -22,969억원, 외국인 +6,768억원, 기관 +6,848억원</td></tr>
+          <tr><td>코스닥</td><td>756.13</td><td class="chg up">+3.27%</td><td class="plain">개인 -3,639억원, 외국인 +1,904억원, 기관 +1,571억원</td></tr>
+          <tr><td>다우 (12/2 마감)</td><td>51,552</td><td class="chg up">+0.68%</td><td class="plain">DIA 환산 — 오늘 프리마켓 -0.68%</td></tr>
+          <tr><td>S&amp;P500 (12/2 마감)</td><td>7,429</td><td class="chg down">-0.03%</td><td class="plain">SPY 환산 — 오늘 프리마켓 -0.65%</td></tr>
+          <tr><td>나스닥 (12/2 마감)</td><td>24,769</td><td class="chg down">-0.42%</td><td class="plain">ONEQ 환산</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">코스피·코스닥은 오늘 실시간 거래 결과를 그대로 반영한다. 美 3대지수는 수요일(12/2) 확정 마감치가 최신이며, 다우는 상승했으나 S&amp;P500·나스닥은 소폭 하락 마감했고 오늘 프리마켓도 전반적으로 약세다(반도체주 차익실현 영향).</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">20.1</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 20.13(전일比 +1.75pt, +9.52%)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 전일(수) 18.38로 '안정' 등급에 머물렀으나 하루 만에 9.52% 급등해 '경계' 등급으로 복귀했다 — 아시아 증시가 동시에 급등한 것과 대비되는 이례적 디커플링으로, 12/5 고용보고서·12/11 FOMC를 앞둔 헤지 수요가 반영된 것으로 보인다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (하나은행, 12/3 19:09 KST 실시간)</dt><dd>1,321.90원 (-0.42%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/2 마감)</dt><dd>$335.41 (+1.45%); 오늘 프리마켓 $340.31(+1.46%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/2 마감)</dt><dd>$145.46 (+1.33%); 오늘 프리마켓 $142.69(-1.90%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 소폭 하락했다. 금은 호르무즈 리스크·안전자산 수요에 강한 달러에도 불구하고 큰 폭 상승했고(Kitco: "Gold gains $54"), WTI도 호르무즈 공격 3일째로 추가 상승했으나 오늘 프리마켓에서는 美 원유재고 증가 영향으로 소폭 반납 중이다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>두산에너빌리티</b> — 컨센서스 목표주가 100,429원(14개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Broadcom</b> — 컨센서스 목표주가 $521.05(50명 애널리스트 평균, +53.09% 상승여력), 투자의견 Strong Buy.</li>
+      <li style="padding-left:0;"><b>한국전력</b> — 컨센서스 목표주가 39,222원(19개 기관 평균), 투자의견 3.84(Buy).</li>
+      <li style="padding-left:0;"><b>Duke Energy</b> — 컨센서스 목표주가 $134.66(23명 애널리스트 평균, +2.55% 상승여력), 투자의견 Buy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">두산에너빌리티</span><span class="stock-code mono">034020</span></div>
+        <div class="stock-price mono">54,700원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (오늘 거래범위 48,150~56,000원; 장마감 후 NXT 54,700원 +12.32%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">발전설비(가스터빈·원전·SMR)</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 코스피 상승을 이끈 AI 데이터센터 전력수요 테마의 대표주로, 단일 종목 기준 가장 큰 폭(+12%대)으로 급등해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">35조 386억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">113.51배 · 3.80배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">22.16%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">100,429원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>대형 가스터빈 수주 본격화와 체코 신규원전 기자재 공급 계약으로 2026년 상반기 영업이익이 전년比 32.4% 증가했으며, AI 확산에 따른 데이터센터 전력수요 증가로 가스복합·원자력발전 수요가 지속 확대될 전망이다(FnGuide)</li>
+        <li>대신증권(10/30)은 "시장과 산업의 시차 — 2026 SMR 첫걸음, 2H27 원전 수주 확대 본격화"라고 평가하며 SMR(소형모듈원전) 시장 개화를 중장기 모멘텀으로 꼽았다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>PER 113.51배(2026E)로 밸류에이션 부담이 매우 크고, 52주 최고가(139,200원) 대비 현재가는 약 61% 낮은 수준이다 — 하루 12%대 급등 자체가 단기 과열 신호일 수 있다</li>
+        <li>신한투자(10/30)는 "주가와 수주의 온도차"를 지적했고, 유진투자(10/30)는 "펀더멘털은 견고하나 노이즈로 인한 일시적 주가 하락"이라며 변동성이 큰 종목임을 시사했다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 매우 유의.</b> AI 전력수요·SMR 성장 스토리는 유효하나, 극심한 단기 변동성과 높은 밸류에이션을 함께 고려해야 한다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Broadcom</span><span class="stock-code mono">NASDAQ:AVGO</span></div>
+        <div class="stock-price mono">$340.36<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/2 종가, -0.44%; 프리마켓 $338.33 -0.60%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">AI 커스텀 반도체</span></div>
+      <p class="why"><b>선정 이유</b> — 두산에너빌리티와 짝을 이루는 美 AI 인프라 핵심주로, Morgan Stanley가 엔비디아를 제치고 반도체 업종 최선호주(Top Pick)로 지정한 점과 12/9 실적 발표를 앞둔 점에서 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$1.62T</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">43.44배 · 19.63배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Strong Buy(50명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$521.05(+53.09%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $89.10B(+48.7%), 순이익 $38.27B(+102.1%)로 AI 커스텀칩 수요 확대의 핵심 수혜주 — Morgan Stanley는 엔비디아를 대신해 반도체 업종 Top Pick으로 지정하며 목표가 $505(+61.7%)를 제시했다(Barron's, MarketWatch)</li>
+        <li>Bernstein 등도 37% 반도체 섹터 급락 이후 최선호 반등주로 Broadcom을 지목했다(TipRanks)</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>Invezz(12/2)는 "Nvidia를 둘러싼 美 의회 압박이 커지면서 12/9 Broadcom 실적 발표의 중요성이 한층 높아졌다"고 전했다 — 실적 발표 전까지 반도체주 전반의 차익실현 압력(12/2 프리마켓 하락)이 계속될 수 있다</li>
+        <li>52주 최고($495.00) 대비 약 31% 낮은 수준이며, 최근 Google의 자체 TPU 칩 주문 축소 소식에 11.4% 급락한 전례가 있어 빅테크 자체 설계 반도체(TPU 등) 경쟁 리스크도 상존한다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 유의.</b> AI 커스텀칩 수요와 Top Pick 지위는 긍정적이나, 12/9 실적 발표 전까지 정치적 리스크·차익실현 압력에 따른 변동성이 예상된다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">한국전력</span><span class="stock-code mono">015760</span></div>
+        <div class="stock-price mono">26,700원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (오늘 거래범위 26,000~26,900원; 장마감 후 NXT 26,700원 +1.71%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">전력 유틸리티</span></div>
+      <p class="why"><b>선정 이유</b> — 두산에너빌리티와 같은 전력 테마이지만 실적 부진·저평가로 소외돼온 국내 대표 유틸리티로, 비인기 업종의 전형과 테마의 이면을 함께 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">17조 1,404억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">5.82배 · 0.33배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">20.10%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">39,222원(3.84)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>고리 2호기 재가동 및 고리 3·4호기 계속운전 허가 취득으로 원전 이용률이 증가하고 있고, 체코 신규원전 수주로 K-원전의 유럽 진출 초석을 마련했다(FnGuide)</li>
+        <li>유진투자(11/16)는 "AI투자를 위한 요금 인상과 시장 개방 명분"이라며 전기요금 인상 기대감을 신규 모멘텀으로 제시했다. PBR 0.33배로 업종PER(3.00배) 대비도 저평가 구간이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>2026년 3분기 누적 연결 영업이익이 전년比 43.2% 감소, 순이익은 50.2% 감소 — 연료단가 상승 부담이 지속되고 있다(FnGuide, SK증권 "피할 수 없는 연료단가 상승")</li>
+        <li>하나증권(11/13)은 "아빠 찬스"라는 제목으로 정책 의존적 요금 구조의 한계를 지적했고, 다수 기관이 최근 목표가를 하향(한화투자 -31.91%, IBK투자 -49.35%)했다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 원전 이용률 개선과 요금 인상 기대는 긍정적이나, 연료단가 부담과 정책 의존성이 상존한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Duke Energy</span><span class="stock-code mono">NYSE:DUK</span></div>
+        <div class="stock-price mono">$131.31<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/2 종가, +0.67%; 프리마켓 $130.66 -0.50%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">전력 유틸리티</span></div>
+      <p class="why"><b>선정 이유</b> — 한국전력과 짝을 이루는 美 대표 전력 유틸리티로, AI 데이터센터 전력수요 수혜가 거론되면서도 전통적으로 소외돼온 방어주의 역설을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$102.38B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">19.19배 · 18.89배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(23명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$134.66(+2.55%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>Reuters(12/2)에 따르면 Duke Energy는 노스캐롤라이나 Brunswick 원전의 운영 허가를 20년 연장 신청했다 — EIA는 AI 전력수요 급증으로 美 전력소비가 2026·2027년 사상 최고치를 기록할 것으로 전망했다</li>
+        <li>TipRanks는 Southern Co·Duke Energy·AEP를 AI 전력수요 수혜주로 꼽았으며, 최근 한 달간 Truist·Morgan Stanley·Mizuho·BTIG 등 다수 기관이 목표가를 상향했다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>배당수익률 3.31%의 전형적 저베타(0.31) 방어주로, AI 반도체 랠리 국면에서는 상대적으로 소외되는 경향이 있다 — 목표주가 상승여력도 +2.55%로 크지 않다</li>
+        <li>규제 유틸리티 특성상 요금 인상 승인 등 정책 리스크에 수익성이 좌우되며, 성장성은 반도체·AI 모멘텀 종목 대비 제한적이다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> AI 전력수요 수혜와 원전 투자 확대는 긍정적이나, 방어주 특유의 낮은 성장성과 제한적 상승여력이 발목을 잡는다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">12/5(금)</span><span>美 11월 비농업 고용지표 발표 — 12/11 FOMC 전 마지막 핵심 지표</span></li>
+      <li><span class="when mono">12/9(수)</span><span>Broadcom 4분기 실적 발표(장마감 후) — AI 반도체 섹터 전반의 바로미터</span></li>
+      <li><span class="when mono">12/11(목)</span><span>美 FOMC 금리 결정 — 경기 연착륙 기대 vs 인플레이션 우려 분기점</span></li>
+      <li><span class="when mono">진행 중</span><span>VIX의 '경계'→'안정' 재진입 여부 및 호르무즈 해협 리스크 전개 상황 주시</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-03</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
