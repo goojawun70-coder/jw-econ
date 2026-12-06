@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-06</title>
+<meta name="description" content="[주말 특집 Ⅱ] 호르무즈 해협 인근서 美 F-16 전투기가 추락, 美·이란이 원인을 두고 '우군 오사냐 이란 격추냐'를 놓고 공방을 벌이며 전쟁이 10개월째 교착 국면에 접어들었다. 국내·美 증시는 모두 휴장으로 토요일 수치가 그대로 유지된다. 한화오션·Lockheed Martin(인기테마), 한국가스공사·Kinder Morgan(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Weekend Special Ⅱ</div>
+    <h1>[주말 특집 Ⅱ] 호르무즈 해협서 美 F-16 추락 — "우군 오사냐 이란 격추냐" 공방 속 전쟁 10개월째 교착</h1>
+    <div class="date">2026년 12월 6일 일요일 · 국내·美 증시 모두 휴장 — 시황은 토요일과 전부 동일, 오늘은 호르무즈 F-16 추락 사건이 리드</div>
+    <p class="thesis">현지시간 금요일 밤, 美 공군 F-16 전투기 한 대가 호르무즈 해협 인근 이란 해역에서 추락했다. 美 중부사령부(CENTCOM)는 조종사가 비상 탈출 후 드론보트로 구조돼 "양호한 상태"라고 밝혔지만, 추락 원인을 두고 양측 주장이 엇갈린다. 이란군 수뇌부는 "자체 방공 데이터상 다른 美 F-16이 쏜 것"이라며 우군 오사(friendly fire) 가능성을 제기했고, 이란 메흐르통신은 처음엔 "이란 방공망이 격추했다"고 보도했다가 곧 철회했다. 트럼프 대통령은 "맞았을 수도, 기체 결함일 수도 있다"며 조사 중이라고 말을 아꼈다. 이번 사건은 전쟁이 10개월째로 접어든 가운데 지난 4월 F-15E 추락에 이어 두 번째 美 전투기 손실로, 도하포럼에 참석한 英 MI6 국장은 "호르무즈를 둘러싼 이란의 공세적 행동이 전쟁을 재점화할 수 있다"고 경고했다. 코스피·코스닥·美 3대지수·VIX·환율·원자재는 토·일 이틀째 거래가 없어 모두 토요일자와 완전히 동일한 수치다(새로운 시황 정보 없음). 오늘은 호르무즈 리스크 확대와 맞물리는 방산·에너지 테마로 한화오션·Lockheed Martin(인기테마), 한국가스공사·Kinder Morgan(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>美 F-16, 호르무즈 해협 인근서 추락 — 조종사는 드론보트로 무사 구조</strong>
+      <p>Al Jazeera(12/5)에 따르면 호르무즈 해협 인근 임무 수행 중이던 美 공군 F-16 전투기가 추락해 오만 해안 인근에서 비상 탈출했다. CENTCOM은 사로닉(Saronic)社의 자율수상정(드론보트) "코르세어"를 투입해 조종사를 1시간 이내에 구조했다고 밝혔으며, 추락 원인은 "조사 중"이라고 말했다. 이 드론보트가 구조 작전에 투입된 것은 지난 6월 아파치 헬기 추락 구조에 이어 이번이 두 번째다.</p>
+      <span class="src">Al Jazeera 2026-12-05</span>
+    </div>
+    <div class="news-item">
+      <strong>이란 "데이터상 다른 美 F-16이 쏜 것" — 美·이란 '우군 오사' 공방</strong>
+      <p>이란군 합동참모본부는 "자체 방공 시스템에서 수신한 데이터"를 근거로 추락한 F-16이 또 다른 美 F-16에 의해 격추됐다고 주장했다. 이란 메흐르통신은 앞서 "이란 방공망(15호르다드 시스템)이 격추했다"고 보도했으나 "정확하지 않다"며 철회했다. 트럼프 대통령은 캘리포니아 레이건 도서관에서 "맞았을 수도, 기체 결함일 수도 있다. 그만큼 많이 쏘다 보면 가끔 뭔가에 맞기도 한다"고 언급했고, CBS는 지대공 미사일에 의한 피격 가능성을 보도했다.</p>
+      <span class="src">Al Jazeera 2026-12-05</span>
+    </div>
+    <div class="news-item">
+      <strong>IRGC, 호르무즈서 美 무인정찰선 나포 — 기싸움 계속</strong>
+      <p>이란 혁명수비대(IRGC) 해군은 토요일 오전 "정보·작전 작전"을 통해 호르무즈 해협에서 美 무인수상정을 나포했다고 밝혔다. 美 측은 이란이 호르무즈를 지난 3월부터 선박 통행 차단 상태로 유지하며 美 호위 하 상선들에 대한 공세도 지속하고 있다고 전했다. 11월 하반월에만 美 보호 하 상선 최소 15척이 이란의 미사일·드론 공격을 받았으며, 이는 올 여름 최고조였던 수준을 넘어선 것으로 평가된다.</p>
+      <span class="src">Al Jazeera, Wisevoter 2026-12-05</span>
+    </div>
+    <div class="news-item">
+      <strong>美 국방부, 중동에 요격 미사일 추가 보급 — MI6 국장 "확전 가능성" 경고</strong>
+      <p>Wisevoter(12/5)에 따르면 美 국방부는 드론 요격에 쓰이는 일부 미사일 재고가 소진되고 있어 중동 지역에 추가 탄약을 보급했다. 도하포럼에 참석한 英 MI6 국장 블레이즈 메트레웰리는 "이란 정권은 호르무즈 해협을 인질로 잡고, 재무장하며, 주변국을 위협하는 데 집중하고 있다. 바로 이런 공세적 행동이 전쟁을 재점화시킬 수 있다"고 경고했다.</p>
+      <span class="src">Wisevoter 2026-12-05</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,241.55</td><td class="chg down">-5.01%</td><td class="plain">12/4(금) 마감 — 토요일과 동일, 변동없음(오늘도 국내 증시 휴장)</td></tr>
+          <tr><td>코스닥</td><td>711.39</td><td class="chg down">-5.92%</td><td class="plain">12/4(금) 마감 — 토요일과 동일, 변동없음</td></tr>
+          <tr><td>다우 (12/4 마감)</td><td>51,047</td><td class="chg down">-0.81%</td><td class="plain">DIA 환산 — 토요일과 동일, 변동없음(美 증시도 토·일 휴장)</td></tr>
+          <tr><td>S&amp;P500 (12/4 마감)</td><td>7,321</td><td class="chg down">-1.50%</td><td class="plain">SPY 환산 — 토요일과 동일</td></tr>
+          <tr><td>나스닥 (12/4 마감)</td><td>24,252</td><td class="chg down">-2.42%</td><td class="plain">ONEQ 환산 — 토요일과 동일</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">오늘(일)도 국내·美 증시 모두 거래가 없는 주말 이틀째라, 위 수치는 전부 토요일자 발행본과 동일하다(신규 시황 정보 없음). 월요일(12/7) 국내 증시 재개장 시 반영될 美 반도체주 급락·호르무즈 리스크 반응에 주목할 필요가 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">21.7</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 21.67(금요일 마감 기준, 토요일과 동일 — 변동없음)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 금요일까지 사흘 연속 급등(9.52%→12.51%→17.39%)했던 수치가 주말 이틀째 거래 부재로 21.67에 멈춰 있다 — 월요일 재개장 시 호르무즈 리스크 확대가 추가 변동성으로 이어질지 주목된다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (하나은행, 주말 참고용 고시 — 토요일과 동일)</dt><dd>1,319.50원 (-0.11%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/4 마감 — 토요일과 동일)</dt><dd>$346.91 (+1.19%); 애프터마켓 $347.50(+0.17%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/4 마감 — 토요일과 동일)</dt><dd>$138.58 (-1.14%); 애프터마켓 $138.37(-0.15%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">환율·금·유가 모두 주말 이틀째로 신규 거래가 없어 토요일자 수치를 그대로 유지한다(변동없음). 원/달러는 거래량이 희박한 주말 고시라 월요일 재조정될 수 있음에 유의할 것 — 호르무즈 리스크가 확대될 경우 유가·안전자산 수요에 영향을 줄 수 있어 월요일 개장 직후 흐름을 주시할 필요가 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>한화오션</b> — 컨센서스 목표주가 93,864원(22개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Lockheed Martin</b> — 컨센서스 목표주가 $660.86(26명 애널리스트 평균, +5.38% 상승여력), 투자의견 Buy.</li>
+      <li style="padding-left:0;"><b>한국가스공사</b> — 컨센서스 목표주가 49,818원(11개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Kinder Morgan</b> — 컨센서스 목표주가 $37.36(25명 애널리스트 평균, +12.43% 상승여력), 투자의견 Buy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">한화오션</span><span class="stock-code mono">042660</span></div>
+        <div class="stock-price mono">48,750원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/4(금) 종가, -6.61%; NXT 49,200원 +0.92%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">조선(특수선·LNG운반선) · 방산</span></div>
+      <p class="why"><b>선정 이유</b> — 잠수함·구축함 등 특수선 건조를 전문으로 하는 조선·방산 겸업사로, 호르무즈 해협 긴장 확대 국면에서 해군력·조선 수요 테마가 부각될 수 있어 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">14조 9,377억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">8.80배 · 1.82배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">10.45%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">93,864원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 연결 매출액 +27.6%, 영업이익 +80.7%, 순이익 +111.2% YoY로 큰 폭 개선되고 있다 — LNG·원유 운반선 등 친환경·고부가 선종 중심 선별 수주 전략이 핵심이다(FnGuide)</li>
+        <li>최대주주가 한화에어로스페이스(지분 30.44%)로, 호르무즈 리스크 등으로 글로벌 해군력 증강 수요가 부각될 경우 잠수함·구축함 전문 특수선 부문의 수혜가 기대된다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 1년 수익률 -54.23%, 3개월 -43.84%로 급격한 밸류에이션 재평가를 겪고 있으며, 다수 증권사가 최근 목표가를 큰 폭 하향했다(신영 -44.12%, 유안타 -41.90%, iM -28.57%)</li>
+        <li>52주 최고가(154,800원) 대비 현재가는 약 68% 낮은 수준으로, 추가 하락 리스크에 대한 경계감도 여전하다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 유의.</b> 실적 개선세는 뚜렷하나 최근 급격한 주가 조정으로 센티먼트가 취약해, 호르무즈 리스크 전개 양상에 따라 변동성이 커질 수 있다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Lockheed Martin</span><span class="stock-code mono">NYSE:LMT</span></div>
+        <div class="stock-price mono">$627.11<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/4 종가, +1.43%; 애프터마켓 $626.20 -0.15%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">항공·방산(미사일·전투기)</span></div>
+      <p class="why"><b>선정 이유</b> — 세계 최대 방산업체로, 호르무즈 해협에서 美 전투기가 손실된 바로 다음 날 신형 저가형 장거리 미사일을 공개해 "방산 수요 급증" 흐름을 가장 직접적으로 보여주는 종목이라 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$144.87B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">22.27배 · 19.57배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(26명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$660.86(+5.38%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $79.12B(+7.9%), 순이익 $6.51B(+55.1%), EPS $28.16(+57.5%)로 뚜렷한 실적 개선세를 보이고 있다</li>
+        <li>12/3 저가형 장거리 순항미사일 "JASSM ACE 지상발사형"을 공개하며 CNBC는 "방산 수요 급증에 따른 신제품"이라 평가했다 — 호르무즈 등 중동 긴장 확대가 추가 수주로 이어질 수 있는 구조다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>트럼프 행정부와 "백인 근로자 차별" 관련 의혹으로 $29.5M 합의금을 지불하기로 하는 등 평판 리스크가 상존한다</li>
+        <li>현재가가 52주 최고($692.00)에 근접해 있어 PER 22.27배 밸류에이션 부담과 함께 추가 상승여력(+5.38%)은 상대적으로 제한적이다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> 중동 지역 방산 수요 확대의 직접 수혜주로, 실적·신제품 모멘텀이 뚜렷하나 밸류에이션은 이미 상당 부분 반영돼 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">한국가스공사</span><span class="stock-code mono">036460</span></div>
+        <div class="stock-price mono">35,250원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/4(금) 종가, -0.84%; NXT 35,200원 -0.14%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">천연가스 유틸리티</span></div>
+      <p class="why"><b>선정 이유</b> — 국내 유일 천연가스 도매사업자로, 호르무즈 해협이 봉쇄 국면에 놓인 상황에서 LNG 조달·에너지 안보 리스크를 보여줄 대표적인 '비인기 업종' 공기업이라 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">3조 2,540억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">2.29배 · 0.25배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">14.00%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">49,818원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 연결 매출액 +0.3%, 영업이익 +33.5%, 순이익 +113.8% YoY — 해외 자원개발(11개국 21개 프로젝트) 실적 호조가 성장을 이끌고 있다(FnGuide)</li>
+        <li>현금배당수익률 3.27%(2026E 5.93% 전망)로 배당 매력이 크며, 호르무즈 리스크가 LNG 공급망 불안으로 번질 경우 국내 에너지 안보의 핵심 공기업으로 재평가될 수 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>하나증권(11/13)은 "JKM 강세로 실적과 미수금(가스요금 미수)이 동반 증가"하고 있다고 지적 — 수금 지연에 따른 재무 부담이 상존한다</li>
+        <li>최근 1개월 수익률 -6.87%로 단기 조정을 겪고 있으며, 전기·가스 유틸리티 업종 특성상 정책·요금 규제 리스크에도 노출돼 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> 해외 자원개발 실적 호조와 배당 매력이 견고하며, 에너지 안보 재평가 국면에서 방어적 매력이 부각될 수 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Kinder Morgan</span><span class="stock-code mono">NYSE:KMI</span></div>
+        <div class="stock-price mono">$33.23<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/4 종가, +0.36%; 애프터마켓 $33.10 -0.39%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">에너지 미드스트림(파이프라인)</span></div>
+      <p class="why"><b>선정 이유</b> — 한국가스공사와 짝을 이루는 美 최대 천연가스 파이프라인·미드스트림 인프라 기업으로, 호르무즈 리스크 국면에서 북미산 가스 수송 인프라의 상대적 안정성을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$74.03B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">20.63배 · 21.32배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(25명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$37.36(+12.43%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $18.34B(+11.7%), 순이익 $3.59B(+32.1%)로 꾸준한 성장세이며, 3분기 프로젝트 백로그가 사상 최대인 $14.4B까지 확대됐다</li>
+        <li>12/3 美 하원이 249-176으로 에너지 인프라 허가개혁법안을 통과시켜 신규 파이프라인 프로젝트 추진이 가속화될 전망이며, 배당수익률 3.58%로 안정적 현금흐름 매력도 보유했다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>Jefferies는 최근 목표가를 $37→$34로 하향하며 Hold 의견을 유지해, 기관별 전망이 엇갈리고 있다</li>
+        <li>PER 20.63배·Forward PER 21.32배로 밸류에이션이 이미 꽤 반영돼 있어, 추가 상승여력이 제한적이라는 평가도 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적으로 긍정적.</b> 안정적 배당과 사상 최대 백로그가 긍정적이나, 밸류에이션 부담과 기관별 전망 차이로 추가 상승여력은 제한적이다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">12/7(월)</span><span>국내 증시 재개장 — 금요일 美 반도체주 급락과 호르무즈 해협 리스크 확대가 월요일 코스피·코스닥에 어떻게 반영될지 주목</span></li>
+      <li><span class="when mono">12/9(수)</span><span>美 FOMC 금리 결정(한국시간 밤) + Broadcom 4분기 실적 발표(장마감 후) — 금리인하 폭과 AI 반도체 센티먼트 회복 여부의 이중 분수령</span></li>
+      <li><span class="when mono">진행 중</span><span>호르무즈 해협 F-16 추락 사건 조사 결과, 美-이란 추가 확전 여부</span></li>
+      <li><span class="when mono">진행 중</span><span>OpenAI 매출 둔화를 둘러싼 AI 인프라 지출 지속가능성 논란 추이, VIX의 추가 상승 여부</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-06</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
