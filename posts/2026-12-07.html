@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-07</title>
+<meta name="description" content="코스피가 반도체주 약세 속 2거래일 연속 하락해 5,223.94(-0.34%)로 마감했다. Micron은 Bernstein의 투자의견 하향에 프리마켓에서 3%대 추가 하락, 국내 한미반도체도 7.70% 급락했다. 반면 유가는 호르무즈 해협 신규 공격 소식에 장중 반등해 S-Oil이 애프터마켓에서 1.30% 상승했다. 한미반도체·Micron(인기테마), S-Oil·Valero Energy(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Briefing</div>
+    <h1>반도체 셀오프 지속에 코스피 2거래일째 하락 — 유가는 호르무즈 신규 공격에 반등</h1>
+    <div class="date">2026년 12월 7일 월요일 · 코스피 5,223.94(-0.34%), 코스닥 707.27(-0.58%)</div>
+    <p class="thesis">지난 금요일 美 증시를 뒤흔든 AI 반도체 셀오프의 여진이 오늘 국내 증시로 이어졌다. 코스피는 반도체주 약세 속에 2거래일 연속 하락해 5,223.94(-0.34%)로 마감했고, 코스닥도 0.58% 밀렸다. 특히 한미반도체는 7.70% 급락했는데, 메모리 반도체 대장주 Micron이 Bernstein의 투자의견 하향("메모리 우위가 뒤집힐 수 있다")에 금요일(-4.47%)에 이어 월요일 프리마켓에서도 3%대 추가 하락한 영향이 국내로 전이된 것으로 풀이된다. 반면 유가는 오전 공급과잉 우려로 3거래일 연속 하락하다가, 호르무즈 해협 인근 신규 공격 소식(WSJ)이 전해지며 장중 반등했다 — 국내 정유주 S-Oil은 정규장에서 2.54% 내렸지만 장마감 후 애프터마켓에서는 1.30% 올랐다. VIX는 전일 종가 21.67 대비 소폭 높은 21.9 안팎에서 '경계' 등급을 유지하고 있다(美 정규장 개장 전 수치). 오늘은 이 두 흐름 — AI 메모리 셀오프와 호르무즈發 유가 반등 — 을 각각 대표하는 한미반도체·Micron(인기테마), S-Oil·Valero Energy(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>Micron, Bernstein 투자의견 하향에 프리마켓 3%대 추가 하락 — "메모리 우위 뒤집힐 수 있다"</strong>
+      <p>TipRanks·MarketWatch(12/7)에 따르면 Bernstein의 애널리스트 마크 리(Mark Li)가 Micron의 투자의견을 Outperform에서 하향 조정하며, 최근 메모리 반도체 업체들이 보여온 강세가 계속 이어질지에 신중한 견해를 내놨다. 이 여파로 Micron은 월요일 프리마켓에서 3.08% 추가 하락했다 — 금요일(-4.47%)에 이어 이틀째 약세다. 다만 조지 시(George Seay) 등 일부 투자자는 "시장의 불확실성이 오히려 매수 기회"라며 Micron·AMD·인텔에 대한 긍정적 시각을 유지했다.</p>
+      <span class="src">TipRanks, MarketWatch, Schwab Network 2026-12-07</span>
+    </div>
+    <div class="news-item">
+      <strong>유가, 공급과잉 우려로 3거래일 하락하다 호르무즈 신규 공격 소식에 반등</strong>
+      <p>Reuters는 월요일 오전 "美 경제 성장 우려와 공급 개선 기대"로 유가가 3거래일 연속 하락했다고 보도했으나, 이후 WSJ는 "호르무즈 해협을 지나는 유조선에 대한 일련의 공격과 지속되는 군사적 충돌로 중동 공급 우려가 재부각되며 유가가 반등했다"고 전했다. 美-이란 전쟁이 10개월째로 접어든 가운데 호르무즈 관련 리스크가 유가 방향을 좌우하는 패턴이 반복되고 있다.</p>
+      <span class="src">Reuters, WSJ 2026-12-07</span>
+    </div>
+    <div class="news-item">
+      <strong>코스피, 반도체주 약세에 2거래일 연속 하락 — 외국인·기관 동반 순매도</strong>
+      <p>코스피는 5,223.94(-17.61pt, -0.34%)로 마감해 금요일 5.01% 급락에 이어 이틀째 밀렸다. 외국인이 5,834억원, 기관이 3,034억원을 순매도하며 지수를 눌렀다(네이버금융 투자자별 매매동향). 코스닥은 707.27(-4.12pt, -0.58%)로, 개인이 2,363억원을 순매수했음에도 외국인(-896억원)·기관(-1,475억원)의 동반 매도에 밀렸다.</p>
+      <span class="src">m.stock.naver.com 2026-12-07</span>
+    </div>
+    <div class="news-item">
+      <strong>한미반도체, 7.70% 급락 — AI 메모리 셀오프 국내 전이</strong>
+      <p>국내 반도체 장비 대표주 한미반도체가 오늘 7.70% 급락해 169,100원에 마감했다. HBM용 TC본더 수요 자체는 견조하지만, Micron 등 해외 메모리 반도체주의 약세와 AI 인프라 지출 지속가능성 논란이 공급망 전반의 센티먼트를 끌어내린 것으로 풀이된다.</p>
+      <span class="src">m.stock.naver.com, FnGuide 2026-12-07</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,223.94</td><td class="chg down">-0.34%</td><td class="plain">오늘(월) 마감 — 2거래일 연속 하락</td></tr>
+          <tr><td>코스닥</td><td>707.27</td><td class="chg down">-0.58%</td><td class="plain">오늘(월) 마감</td></tr>
+          <tr><td>다우 (12/4 마감)</td><td>51,047</td><td class="chg down">-0.81%</td><td class="plain">DIA 환산 — 美 정규장 아직 미개장, 프리마켓 +0.24%</td></tr>
+          <tr><td>S&amp;P500 (12/4 마감)</td><td>7,321</td><td class="chg down">-1.50%</td><td class="plain">SPY 환산 — 프리마켓 +0.05%</td></tr>
+          <tr><td>나스닥 (12/4 마감)</td><td>24,252</td><td class="chg down">-2.42%</td><td class="plain">ONEQ 환산 — Micron 프리마켓 -3.15%로 약세 주도</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">코스피·코스닥은 오늘(월) 실시간 마감 수치다. 美 3대지수는 아직 정규장이 열리지 않아(한국시간 오후 발행 기준) 금요일(12/4) 확정 마감치를 유지하며, 프리마켓 동향만 참고용으로 병기했다 — 다우·S&amp;P500은 소폭 상승 흐름이나 Micron의 추가 하락이 나스닥에 부담을 줄 수 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">21.9</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 21.87(전일 종가 21.67 대비 +0.92%, 美 정규장 개장 전 호가 기준)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. CNBC·Yahoo Finance 모두 美 정규장 개장 전(한국시간 발행 시점 기준) 호가라 21.3~22.3 범위에서 등락 중이며, 정규장 마감가는 한국시간 내일 새벽 확정된다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (신한은행, 오늘 19:12 KST 실시간)</dt><dd>1,312.60원 (-0.64%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/4 마감)</dt><dd>$346.91 (+1.19%); 프리마켓 $346.20(-0.20%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/4 마감)</dt><dd>$138.58 (-1.14%); 프리마켓 $139.79(+0.87%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 오늘 실시간 고시 기준으로 원화가 소폭 강세(-0.64%)를 보였다. 금·유가는 美 정규장이 아직 열리지 않아 금요일 확정 마감치를 유지하되, 프리마켓에서는 유가가 호르무즈 신규 공격 소식에 반등 조짐을 보이고 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>한미반도체</b> — 컨센서스 목표주가 240,000원(2개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Micron</b> — 컨센서스 목표주가 $1,481.02(49명 애널리스트 평균, +103.69% 상승여력), 투자의견 Strong Buy.</li>
+      <li style="padding-left:0;"><b>S-Oil</b> — 컨센서스 목표주가 179,833원(12개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Valero Energy</b> — 컨센서스 목표주가 $407.58(20명 애널리스트 평균, +14.37% 상승여력), 투자의견 Hold.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">한미반도체</span><span class="stock-code mono">042700</span></div>
+        <div class="stock-price mono">169,100원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (오늘 거래범위 161,200~174,000원; 종가 169,100원 -7.70%; 장마감 후 NXT 167,900원 -0.71%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">반도체 장비(HBM TC본더)</span></div>
+      <p class="why"><b>선정 이유</b> — HBM 적층 공정의 핵심 장비(TC본더)를 공급하는 국내 대표 반도체 장비주로, 해외 메모리 반도체 셀오프가 국내로 전이되는 양상을 가장 뚜렷하게 보여주는 종목이라 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">16조 1,173억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">61.24배 · 18.01배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">7.93%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">240,000원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>AI 서버·데이터센터 투자 확대에 따라 HBM 수요와 적층 단수가 늘면서 TC본더의 중요성이 커지고 있으며, HBM4/4E용 TC본더 공급 확대로 글로벌 시장 지배력이 강화될 전망이다(FnGuide)</li>
+        <li>2027년부터 대만 AI 패키지 시장에 2.5D TC본더 등 5종 신규 장비를 공급할 예정으로, 고객·지역 다변화가 진행되고 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>오늘 하루 만에 7.70% 급락했다 — Micron 등 해외 메모리 반도체주의 약세와 AI 인프라 지출 지속가능성 논란이 공급망 센티먼트 전반을 끌어내린 영향이다</li>
+        <li>52주 최고가(426,000원) 대비 현재가는 약 60% 낮은 수준이며, PER 61.24배로 밸류에이션 부담도 상당하다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 매우 유의.</b> HBM 장비 수요 펀더멘털은 견고하나, 해외 메모리 센티먼트 변화에 주가가 민감하게 연동되고 있다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Micron</span><span class="stock-code mono">NASDAQ:MU</span></div>
+        <div class="stock-price mono">$727.08<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/4 종가, -4.47%; 프리마켓 $704.15 -3.15%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">메모리 반도체(HBM·DRAM)</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 국내 반도체 장비주 약세를 촉발한 진원지로, HBM 메모리 수요 사이클과 AI 인프라 지출 논란이 정면으로 충돌하는 종목이라 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$825.19B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">9.78배 · 4.15배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Strong Buy(49명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$1,481.02(+103.69%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $133.19B(+256.3%), 순이익 $84.97B(+895.1%)로 HBM 수요 폭발에 따른 실적 개선이 압도적이며, CEO는 "메모리 공급이 2028년까지 타이트하게 유지될 것"이라고 밝혔다(Invezz)</li>
+        <li>Goldman Sachs는 최근 투자의견을 Buy로 상향하며 "전술적으로 매력적인 진입 시점"이라 평가했고, 49명 애널리스트 평균도 Strong Buy를 유지하고 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>Bernstein이 투자의견을 하향하며 "메모리 반도체의 우위가 뒤집힐 수 있다"고 경고 — 금요일(-4.47%)에 이어 월요일 프리마켓에서도 3.15% 추가 하락했다</li>
+        <li>PER 9.78배는 낮아 보이지만 최근 실적이 일회성 호황 성격이 강해, AI 인프라 지출 둔화 논란이 재부각될 경우 벨류에이션 재평가 리스크가 크다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 극심.</b> HBM 수요 펀더멘털은 역사적으로 강력하나, 애널리스트 간 엇갈린 평가와 AI 트레이드 센티먼트 변화로 단기 변동성이 매우 크다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">S-Oil</span><span class="stock-code mono">010950</span></div>
+        <div class="stock-price mono">99,700원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (오늘 거래범위 98,000~102,200원; 종가 99,700원 -2.54%; 장마감 후 NXT 101,000원 +1.30%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">정유·석유화학</span></div>
+      <p class="why"><b>선정 이유</b> — 호르무즈 해협 봉쇄가 정제마진 확대로 직결되는 국내 대표 정유사로, 반도체 셀오프와 무관하게 유가·지정학 변수에 움직이는 '비인기 업종'의 전형이라 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">11조 2,245억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">3.30배 · 0.96배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">81.26%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">179,833원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 연결 매출액 +26.7%, 영업이익·순이익 모두 흑자전환 — 美-이란 전쟁發 호르무즈 봉쇄로 항공유·등유·경유 마진이 크게 확대된 영향이다(FnGuide)</li>
+        <li>Shaheen 프로젝트가 2027년 상업가동을 목표로 진행 중이며, 완료 시 연간 320만톤 석유화학제품을 추가 생산해 사업 포트폴리오가 다변화될 전망이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>오늘 오전 공급과잉 우려로 정규장 중 2.54% 하락했으나, 장마감 후 호르무즈 신규 공격 소식에 애프터마켓에서 1.30% 반등하는 등 유가 뉴스에 따라 변동성이 크다</li>
+        <li>최대주주가 Saudi Aramco 계열사(지분 63.4%)로 지배구조가 집중돼 있으며, 최근 1개월 수익률은 -13.60%로 단기 조정을 겪고 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> 호르무즈發 정제마진 확대 수혜가 뚜렷하며, 유가·지정학 리스크에 대한 헤지 성격의 비인기 업종 대표주로서 매력이 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Valero Energy</span><span class="stock-code mono">NYSE:VLO</span></div>
+        <div class="stock-price mono">$356.38<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/4 종가, -0.13%; 프리마켓 $358.95 +0.72%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">정유·정제(Refining)</span></div>
+      <p class="why"><b>선정 이유</b> — S-Oil과 짝을 이루는 美 최대 독립계 정유사로, 호르무즈 리스크 국면에서 美 정유 업종의 상대적 수혜를 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$99.39B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">8.15배 · 6.12배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Hold(20명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$407.58(+14.37%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) $146.53B(+25.7%), 순이익 $12.91B(+765.9%)로 정제마진 호황의 수혜를 뚜렷하게 누리고 있으며, 3분기 美 정유사 가동률이 97.8%에 달해 업계 전반이 타이트하게 운영되고 있다</li>
+        <li>12/5 LyondellBasell의 휴스턴 정유시설 인수를 완료해 2027년까지 16.5만 배럴/일 규모의 추가 생산능력을 확보할 계획이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>컨센서스 투자의견이 Hold에 머물러 있고, Freedom Broker는 최근 Sell로 하향했다 — 정제마진 호황이 이미 주가에 상당 부분 반영됐다는 평가다</li>
+        <li>호르무즈 리스크가 완화되거나 공급과잉 우려가 재부각되면 유가·정제마진이 동반 둔화될 수 있어, 오늘 오전처럼 뉴스에 따른 변동성이 이어질 수 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적으로 긍정적.</b> 정제마진 호황과 M&amp;A를 통한 증설이 긍정적이나, 밸류에이션이 이미 상당 부분 반영돼 추가 상승여력은 제한적이다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">12/8(화)</span><span>美 FOMC 1일차 회의 시작 — 금리 결정은 12/9(수) 발표</span></li>
+      <li><span class="when mono">12/9(수)</span><span>美 FOMC 금리 결정(현지시간 오후 2시 ET) + Broadcom 4분기 실적 발표(장마감 후) — 금리인하 폭과 AI 반도체 센티먼트 회복 여부의 이중 분수령</span></li>
+      <li><span class="when mono">12/17(목)</span><span>Micron 회계 1분기 실적 발표 — Bernstein 하향 이후 메모리 반도체 피크아웃 논란의 분수령</span></li>
+      <li><span class="when mono">진행 중</span><span>호르무즈 해협 공급 불안과 유가 변동성, AI 메모리 셀오프의 추가 확산 여부</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-07</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
