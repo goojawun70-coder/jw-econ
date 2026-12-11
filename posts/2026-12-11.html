@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-11</title>
+<meta name="description" content="Fed의 매파적 금리 인상 후폭풍에 11월 CPI·AI 데이터센터 자금조달 우려가 겹치며 美 3대지수가 3% 안팎 폭락(다우 -3.13%, S&P500 -2.91%, 나스닥 -3.03%)했다. VIX도 26.23으로 급등, 이 충격이 아시아장까지 이어지며 코스피는 5.36% 폭락한 5,064.32, 코스닥은 3.53% 내린 707.88에 마감했다. 이수페타시스·Oracle(인기테마), KT&G·Philip Morris International(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Briefing</div>
+    <h1>AI 밸류에이션·금리 공포 겹치며 글로벌 증시 셀오프 — 코스피 5.36% 폭락, VIX 26선 급등</h1>
+    <div class="date">2026년 12월 11일 금요일 · 코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%)</div>
+    <p class="thesis">어제(목)까지 브로드컴 실적 서프라이즈로 반등했던 분위기가 美 정규장에서 완전히 뒤바뀌었다. 전날(수) Fed의 매파적 금리 인상(4.00~4.25%)에 11월 소비자물가지수(CPI, 전년比 3.7%)가 여전히 높게 유지된 것으로 확인되며 추가 긴축 우려가 재부각됐고, 여기에 AI 데이터센터 투자·자금조달을 둘러싼 불안(오라클 등 AI 관련주 집중 타격, 엔비디아 하루 시가총액 약 1,750억 달러 증발)이 겹치며 美 3대지수가 일제히 3% 안팎 폭락했다(다우 -3.13%, S&amp;P500 -2.91%, 나스닥 -3.03%) — S&amp;P500 종목의 약 95%가 하락하며 하루 만에 시가총액 최대 1.9조 달러가 증발했다. VIX(공포지수)도 26.23으로 급등해 11/26 이후 최고치를 기록했다. 이 충격이 오늘(금) 아시아장까지 이어지며 코스피는 286.77pt(-5.36%) 폭락한 5,064.32, 코스닥은 25.90pt(-3.53%) 내린 707.88에 마감했다 — 상승 종목(118개)보다 하락 종목(765개)이 압도적으로 많은 전면적 셀오프였다. 금(-4.13%)·유가(-0.65%)도 동반 하락하며 "현금만 안전하다"는 리스크오프 심리가 전 자산군에 퍼졌다. 오늘은 AI 밸류에이션 공포의 중심에 선 이수페타시스·Oracle(인기테마)과, 전면적 셀오프 속에서도 상대적 안정을 보인 방어주 KT&amp;G·Philip Morris International(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>美 증시, Fed 매파 후폭풍에 11월 CPI 겹쳐 대규모 셀오프 — 다우 3.13%·S&amp;P500 2.91%·나스닥 3.03% 급락</strong>
+      <p>어제(목) 美 3대지수가 일제히 급락했다. 다우존스는 1,587포인트(-3.13%) 급락한 49,148.59, S&amp;P500은 211.50포인트(-2.91%) 내린 7,046.57, 나스닥종합은 729.04포인트(-3.03%) 하락한 23,334.34에 마감했다(복수 매체 교차 확인, stockanalysis.com DIA·SPY·ONEQ ETF 히스토리의 등락률(-3.16%/-2.93%/-3.02%)과도 대체로 부합). S&amp;P500 종목의 약 95%가 하락하며 하루 만에 시가총액 최대 1.9조 달러가 증발했다. 전날(수) Fed의 기준금리 인상(4.00~4.25%)에 이어, 11월 CPI가 전년比 3.7%로 여전히 높게 유지된 것이 추가 긴축 우려를 재부각시킨 핵심 배경이다.</p>
+      <span class="src">Fool.com, WiseVoter, stockanalysis.com 2026-12-10·11</span>
+    </div>
+    <div class="news-item">
+      <strong>AI 밸류에이션·데이터센터 자금조달 우려 재부각 — 엔비디아 하루 만에 1,750억 달러 증발</strong>
+      <p>이날 셀오프는 AI 관련주에 집중됐다. 엔비디아는 하루 만에 시가총액 약 1,750억 달러가 증발하며 셀오프를 주도했고, 오라클(ORCL)도 2.61% 추가 하락하며 올해 들어 주가가 반토막난 상태를 이어갔다 — OpenAI의 매출 목표 미달 우려와 데이터센터 투자를 위한 과도한 채무 부담이 지속적으로 거론되고 있다. Danske Bank는 Nscale이 Anthropic향 데이터센터 프로젝트를 보류했다는 소식을 거론하며, AI 인프라 자금조달 우려가 오늘(금) 아시아장까지 확산되고 있다고 분석했다.</p>
+      <span class="src">Barron's, Market Watch, Danske Bank(블룸버그 인용) 2026-12-10·11</span>
+    </div>
+    <div class="news-item">
+      <strong>코스피 5.36%·코스닥 3.53% 폭락 — 美 셀오프 여파로 아시아 투자심리 급랭</strong>
+      <p>美 증시발 셀오프 충격에 코스피는 전일比 286.77pt(-5.36%) 폭락한 5,064.32에 마감했다 — 상승 118개 종목에 하락 765개 종목으로 시장 전반이 무너졌다. 외국인이 26,827억원, 기관이 5,318억원을 순매도한 반면 개인은 23,402억원을 순매수하며 저가 매수에 나섰다(네이버금융 투자자별 매매동향). 코스닥도 25.90pt(-3.53%) 내린 707.88에 마감했다(상승 326·하락 1,351).</p>
+      <span class="src">m.stock.naver.com 2026-12-11</span>
+    </div>
+    <div class="news-item">
+      <strong>VIX 26.23으로 급등(11/26 이후 최고) — 금·유가도 동반 급락, 리스크오프 전면화</strong>
+      <p>VIX(공포지수)는 어제(목) 26.23으로 마감해 지난 11/26 이후 최고치를 기록했다(CNBC·Yahoo Finance). VIX는 지난 11/20 40.03까지 치솟았다가 이후 6거래일 만에 19 밑으로 급격히 안정됐던 전례가 있어, 이번 재급등이 또 한 번의 변동성 국면 진입을 알리는 신호인지 주목된다. 금(GLD)은 4.13% 급락한 $338.14, 유가(USO)도 0.65% 내린 $136.33을 기록하며 "현금만 안전하다"는 전면적 리스크오프 장세를 보였다.</p>
+      <span class="src">CNBC, Yahoo Finance, stockanalysis.com 2026-12-10·11</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,064.32</td><td class="chg down">-5.36%</td><td class="plain">오늘(금) 마감 — 美 셀오프 여파로 전면 하락</td></tr>
+          <tr><td>코스닥</td><td>707.88</td><td class="chg down">-3.53%</td><td class="plain">오늘(금) 마감</td></tr>
+          <tr><td>다우 (12/10 마감)</td><td>49,148.59</td><td class="chg down">-3.13%</td><td class="plain">Fed 후폭풍+CPI — 프리마켓 -0.26%(DIA 환산)</td></tr>
+          <tr><td>S&amp;P500 (12/10 마감)</td><td>7,046.57</td><td class="chg down">-2.91%</td><td class="plain">프리마켓 -0.19%(SPY 환산)</td></tr>
+          <tr><td>나스닥 (12/10 마감)</td><td>23,334.34</td><td class="chg down">-3.03%</td><td class="plain">AI주 집중 타격 — 프리마켓 -0.08%(ONEQ 환산)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">코스피·코스닥은 오늘(금) 실시간 마감 수치다. 美 3대지수는 목요일(12/10) 확정 마감치이며, 복수 매체가 보도한 실제 지수 수치를 stockanalysis.com ETF(DIA·SPY·ONEQ) 히스토리의 등락률과 교차 검증해 채택했다. 오늘 프리마켓은 전날의 급락세가 일단 소강 상태를 보이고 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">26.2</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 26.23(목요일 확정 마감, 전일 20.73 대비 +26.5%)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. VIX는 지난 11/20 40.03까지 치솟았다가 6거래일 만에 19 밑으로 급락해 안정을 찾았었는데, 이번 급등으로 다시 변동성 국면에 진입했는지 주목된다. 오늘(금) 장중에는 26.5~28선 내외에서 움직이고 있다(목요일 확정 마감치 26.23을 공식 수치로 채택, 오늘 수치는 장중 참고용).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (하나은행, 오늘 19:12 KST 실시간)</dt><dd>1,324.50원 (전일 1,321.80원 대비 소폭 상승)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/10 마감)</dt><dd>$338.14 (-4.13%); 프리마켓 $341.58(+1.02%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/10 마감)</dt><dd>$136.33 (-0.65%); 프리마켓 $130.65(-4.17%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 완만히 상승했다. 금은 Fed의 추가 긴축 시그널과 강달러에 급락했으나 오늘 프리마켓엔 반등하고 있고, 유가는 공급과잉 전망 속에 소폭 하락한 데 이어 프리마켓엔 급락세를 보이고 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>이수페타시스</b> — 컨센서스 목표주가 136,364원(11개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Oracle</b> — 컨센서스 목표주가 $224.33(43명 애널리스트 평균, +131.84% 상승여력), 투자의견 Strong Buy.</li>
+      <li style="padding-left:0;"><b>KT&amp;G</b> — 컨센서스 목표주가 247,600원(15개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Philip Morris International</b> — 컨센서스 목표주가 $212.06(17명 애널리스트 평균, +16.57% 상승여력), 투자의견 Buy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">이수페타시스</span><span class="stock-code mono">007660</span></div>
+        <div class="stock-price mono">75,700원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (전일(12/10) 종가 80,500원; 오늘 거래범위 72,500~77,600원; 장마감 후 NXT 75,700원 -5.96%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">AI 서버용 PCB</span></div>
+      <p class="why"><b>선정 이유</b> — AI 서버·데이터센터용 고다층 PCB를 공급하는 국내 대표주로, 오늘 전면화된 AI 밸류에이션 공포가 AI 공급망 종목에 어떻게 전달되는지 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액(12/10 종가 기준)</div><div class="v">5조 9,094억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">21.72배 · 5.86배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">15.00%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">136,364원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 매출+40.4%, 영업이익+61.4%로 AI 인프라 확대에 따른 고다층 PCB 수요 증가가 숫자로 확인되고 있으며, 4공장 양산 가동으로 생산능력을 확장 중이다(FnGuide)</li>
+        <li>글로벌 빅테크 고객을 확보하고 있고, 증권사 리포트들이 "이익 레벨업"·"판가 인상 싸이클"을 언급하며 긍정적으로 평가해왔다(DS투자·키움·하나증권 등)</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>오늘 장중 72,500~77,600원 사이에서 크게 출렁였고, 장마감 후 NXT에서도 전일 종가 대비 5.96% 추가로 밀려 AI 섹터 전반의 공포가 고스란히 반영되고 있다</li>
+        <li>PER(2025A) 35.67배로 밸류에이션 부담이 있으며, 3개월·6개월 수익률이 각각 -28.76%로 중기 조정이 이어지고 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 매우 큼.</b> AI 서버 PCB 수요 성장은 구조적이나, 오늘처럼 AI 섹터 전반의 공포가 커질 때 가장 먼저, 가장 크게 흔들리는 종목이라는 점에 유의해야 한다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Oracle</span><span class="stock-code mono">NYSE:ORCL</span></div>
+        <div class="stock-price mono">$96.76<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/10 종가, -2.61%; 프리마켓 $96.00 -0.79%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">AI 데이터센터·클라우드</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 셀오프의 핵심 축인 "AI 데이터센터 자금조달 우려"의 한가운데 있는 종목으로, 올해 주가가 반토막나며 2001년 이후 최악의 연간 성과를 향하고 있어 AI 밸류에이션 재점검의 상징적 사례를 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$301.67B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">15.17배 · 11.35배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Strong Buy(43명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$224.33(+131.84%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>43명 애널리스트 평균 Strong Buy, 목표주가 $224.33은 현재가 대비 131.84% 높은 수준 — Truist는 최근 "너무 싸서 무시할 수 없다"며 매수 커버리지를 개시했다</li>
+        <li>FY2026 매출 $67.36B(+17.35%), 순이익 $16.98B(+36.49%)로 실적 자체는 견조하며, 12/14(월) 장마감 후 2분기(FY2027) 실적 발표가 반등의 분수령이 될 수 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>올해 주가가 반토막나며 2001년 이후 최악의 연간 성과를 향하고 있고, OpenAI 매출 목표 미달 우려·데이터센터 투자를 위한 $1,200억 규모 자본지출 부담이 지속적으로 거론된다</li>
+        <li>오라클의 5년물 CDS(신용부도스와프) 프리미엄이 기록적 수준으로 확대되며 채권시장에서도 신용 우려가 반영되고 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 고위험·고변동성.</b> 애널리스트들은 여전히 강한 매수를 유지하고 있으나, AI 데이터센터 자금조달을 둘러싼 신용시장의 우려가 해소되지 않는 한 주가 반등은 12/14 실적 발표 결과에 크게 의존할 전망이다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">KT&amp;G</span><span class="stock-code mono">033780</span></div>
+        <div class="stock-price mono">166,900원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (전일(12/10) 종가 167,800원; 오늘 거래범위 165,700~169,500원; 장마감 후 NXT 166,900원 -0.54%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">담배·필수소비재</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 같은 전면적 리스크오프 장세에서 상대적 안정성을 보여주는 국내 대표 방어주로, AI 밸류에이션 공포와 무관하게 움직이는 흐름을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">17조 3,259억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">17.81배 · 1.77배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">49.35%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">247,600원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>국내 궐련 시장점유율 68.3%, 차세대 담배(HNB) 디바이스 점유율 67%로 안정적인 과점적 지위를 유지하고 있으며, 2026년 3분기 누적 영업이익이 +18.9% 증가했다(FnGuide)</li>
+        <li>오늘 글로벌 증시가 폭락하는 가운데서도 거래범위가 165,700~169,500원으로 좁게 유지되며 상대적 안정성을 입증했다 — 현금배당수익률(2026E) 4.71%의 방어적 매력이 부각된 하루였다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>PER 17.81배(2026E)로 밸류에이션이 낮은 수준은 아니며, 52주 수익률이 +18.42%로 이미 상당히 오른 상태라 추가 상승 여력은 제한적일 수 있다</li>
+        <li>해외사업 확장에도 국내 궐련 시장 자체는 정체돼 있어 장기 성장 동력은 신사업(HNB·건강기능식품)에 의존하는 구조다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적(방어주).</b> 오늘 같은 전면적 리스크오프 장세에서 상대적 안정성을 보여준 전형적인 방어주로, 고배당과 과점적 지위가 매력적이다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Philip Morris International</span><span class="stock-code mono">NYSE:PM</span></div>
+        <div class="stock-price mono">$181.91<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/10 종가, -2.97%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">담배·필수소비재</span></div>
+      <p class="why"><b>선정 이유</b> — KT&amp;G와 짝을 이루는 美 대표 담배·필수소비재주로, 오늘 같은 "거의 모든 자산을 파는" 셀오프에서 방어주조차 어떻게 반응하는지 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$283.54B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">26.55배 · 21.06배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(17명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$212.06(+16.57%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>아이코스(IQOS)·ZYN 등 스모크프리 제품 중심 전환이 순조로워 2025년 순이익이 +60.88% 급증했고, 배당수익률 3.52%의 안정적 현금흐름을 제공한다</li>
+        <li>17명 애널리스트 평균 Buy, 목표주가 $212.06(+16.57%) — BTIG·Stifel 등이 최근 목표가를 잇달아 상향했다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>어제(목) 美 증시 전반의 "거의 모든 자산을 파는" 셀오프 속에 PM도 2.97% 하락했다 — 통상 방어주로 분류되는 소비재주조차 리스크오프를 피하지 못한 하루였다</li>
+        <li>해외 지정학적 갈등(중동·우크라이나 등)이 사업에 "증가하는 영향"을 미치고 있다고 회사 스스로 경고했다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 스모크프리 전환과 꾸준한 배당은 긍정적이나, 오늘처럼 시장 전체가 흔들릴 때는 방어주도 예외가 아니라는 점을 보여줬다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">12/14(월)</span><span>오라클(ORCL) 2분기(FY2027) 실적 발표(장마감 후) — AI 데이터센터 투자 지속 가능성 재평가의 분수령</span></li>
+      <li><span class="when mono">진행 중</span><span>Fed의 2027년 추가 긴축 경로(추가 2회 인상 시그널)에 대한 시장 재평가, AI 데이터센터 자금조달·OpenAI 매출 우려 지속 여부</span></li>
+      <li><span class="when mono">진행 중</span><span>호르무즈 해협 공급 리스크와 유가 변동성</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-11</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
