@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-12</title>
+<meta name="description" content="주말 특집. 전일(금) 美 증시는 목요일 대규모 셀오프에서 한숨 돌리며 안정을 찾았다 — 다우 -0.28%, S&P500 +0.25%, 나스닥 +1.00%. VIX도 26.23에서 23.25로 급락했다. 같은 날 유가는 공급과잉·이란戰 완화 기대에 5%대 급락(브렌트 8월來 첫 $85 붕괴)하며 항공주가 급등했다. 국내 증시는 오늘(토) 정규 휴장으로 금요일 마감(코스피 5,064.32·코스닥 707.88)을 유지한다. 대한항공·Delta(인기테마), 현대건설·D.R. Horton(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Briefing</div>
+    <h1>주말 특집 — 美 증시 안정 찾고 VIX 급락, 오일 쇼크로 항공주 급등</h1>
+    <div class="date">2026년 12월 12일 토요일 · 코스피 5,064.32(-5.36%, 12/11 마감) · 코스닥 707.88(-3.53%, 12/11 마감)</div>
+    <p class="thesis">전일(금) 美 증시는 목요일의 대규모 셀오프에서 한숨 돌리며 안정을 찾았다 — 다우는 0.28% 소폭 하락에 그쳤고, S&amp;P500과 나스닥은 각각 0.25%·1.00% 반등했다. VIX(공포지수)도 26.23에서 23.25로 11.36% 급락하며 경계 수준으로 완화됐다. 같은 날 유가는 공급과잉 전망과 이란戰 완화 기대감(美 하원의 관련 결의안 통과, 이스라엘 정치 지형 변화)이 겹치며 WTI가 5.47% 급락(브렌트유는 8월 이후 처음으로 배럴당 $85 아래로 추락)했고, 이 영향으로 항공주들이 일제히 급등했다(델타항공 +6.76%). 반면 국내 증시는 오늘(토) 정규 주말 휴장으로 전 거래일(금) 마감 수치(코스피 5,064.32·코스닥 707.88)를 그대로 유지한다. 오늘은 유가 급락의 수혜·피해가 엇갈리는 항공·건설 테마를 중심으로 대한항공·Delta Air Lines(인기테마), 현대건설·D.R. Horton(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>美 증시, 목요일 셀오프 후 안정 — 다우 -0.28%, S&amp;P500 +0.25%, 나스닥 +1.00%</strong>
+      <p>전일(금) 美 3대지수는 전날의 3%대 폭락에서 벗어나 안정을 찾았다. 다우존스는 1.37포인트 소폭 하락한 반면(-0.28%), S&amp;P500(+0.25%)과 나스닥종합(+1.00%)은 반등했다(stockanalysis.com DIA·SPY·ONEQ ETF 기준). 마켓워치는 "거의 모든 자산을 파는" 목요일 셀오프 이후 "바이어스 스트라이크(buyer's strike)"가 완화되는 모습이라고 평가했다.</p>
+      <span class="src">stockanalysis.com, Market Watch 2026-12-11</span>
+    </div>
+    <div class="news-item">
+      <strong>VIX 23.25로 급락(-11.36%) — 경계 수준으로 완화</strong>
+      <p>VIX(공포지수)는 전일(금) 23.25로 마감해 목요일(26.23) 대비 11.36% 급락했다(CNBC). 장중 한때 27.95까지 올랐다가 22.68까지 내려오는 큰 변동을 보인 뒤 안정됐다. VIX는 지난 11/20 40.03까지 치솟았던 전례가 있어, 이번 급락이 추세적 안정인지 일시적 되돌림인지는 다음 주 초반 반응을 더 지켜봐야 한다.</p>
+      <span class="src">CNBC 2026-12-11</span>
+    </div>
+    <div class="news-item">
+      <strong>유가 급락 — WTI 5.47%↓, 브렌트유 8월來 첫 $85 붕괴, 이란戰 완화 기대</strong>
+      <p>WTI(USO)는 전일(금) 5.47% 급락한 $128.87에 마감했고, 브렌트유는 거의 6% 떨어지며 8월 이후 처음으로 배럴당 $85 밑으로 내려갔다. 공급과잉 전망(IEA의 2027년 공급과잉 축소 전망 수정에도 불구)에 더해, 美 하원이 관련 결의안을 통과시키고 이스라엘 정치 지형 변화(가디 에이젠코트의 부상)가 이란戰 완화 기대를 키운 것이 겹친 결과라고 마켓워치·블룸버그가 분석했다.</p>
+      <span class="src">Market Watch, Bloomberg, stockanalysis.com 2026-12-11</span>
+    </div>
+    <div class="news-item">
+      <strong>항공주 급등 — 델타항공 6.76%↑, 저유가 수혜 기대</strong>
+      <p>stockanalysis.com은 "브렌트유가 $85 밑으로 떨어지며 항공주가 급등하고, 엑손모빌·쉐브론 등 에너지주는 5% 가까이 하락했다"고 전했다. 델타항공은 전일(금) 6.76% 급등한 $85.58에 마감했고, 애프터마켓에서도 추가로 0.43% 올랐다. 아메리칸항공·유나이티드항공도 동반 강세를 보였다.</p>
+      <span class="src">stockanalysis.com 2026-12-11</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,064.32</td><td class="chg down">-5.36%</td><td class="plain">12/11(금) 마감 — 오늘(토) 국내 증시 휴장</td></tr>
+          <tr><td>코스닥</td><td>707.88</td><td class="chg down">-3.53%</td><td class="plain">12/11(금) 마감</td></tr>
+          <tr><td>다우 (12/11 마감)</td><td>49,011</td><td class="chg down">-0.28%</td><td class="plain">DIA 환산 — 목요일 셀오프 후 안정</td></tr>
+          <tr><td>S&amp;P500 (12/11 마감)</td><td>7,064</td><td class="chg up">+0.25%</td><td class="plain">SPY 환산</td></tr>
+          <tr><td>나스닥 (12/11 마감)</td><td>23,568</td><td class="chg up">+1.00%</td><td class="plain">ONEQ 환산 — 반등 주도</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">코스피·코스닥은 토요일인 오늘 국내 증시가 휴장이라 전 거래일(금) 확정 마감 수치를 그대로 유지한다. 美 3대지수는 금요일(12/11) 확정 마감치로, 목요일 대규모 셀오프 이후 안정을 찾는 모습을 보였다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">23.3</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 23.25(금요일 확정 마감, 전일 26.23 대비 -11.36%)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 금요일 장중에는 27.95까지 올랐다가 22.68까지 내려오는 큰 변동을 보인 뒤 23.25로 마감했다 — 목요일 급등(20.73→26.23) 이후의 되돌림이 추세적 안정인지는 다음 주 초반 반응을 지켜봐야 한다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (하나은행, 오늘 17:45 KST — 주말 참고용 고시)</dt><dd>1,327.50원 (-0.38%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/11 마감)</dt><dd>$340.79 (+0.78%); 애프터마켓 $341.47(+0.20%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/11 마감)</dt><dd>$128.87 (-5.47%); 애프터마켓 $129.30(+0.33%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 주말 거래량이 희박해 거래소 고시 수치를 참고용으로만 표기하며, 월요일 재조정될 수 있다. 금은 유가 급락이 인플레이션 압력을 낮출 것이란 기대에 소폭 반등했고, 유가는 공급과잉·이란戰 완화 기대가 겹쳐 급락했다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>대한항공</b> — 컨센서스 목표주가 40,417원(12개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Delta Air Lines</b> — 컨센서스 목표주가 $102.15(25명 애널리스트 평균, +19.36% 상승여력), 투자의견 Strong Buy.</li>
+      <li style="padding-left:0;"><b>현대건설</b> — 컨센서스 목표주가 134,682원(22개 기관 평균), 투자의견 3.95(Buy).</li>
+      <li style="padding-left:0;"><b>D.R. Horton</b> — 컨센서스 목표주가 $148.14(21명 애널리스트 평균, +3.11% 상승여력), 투자의견 Hold.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">대한항공</span><span class="stock-code mono">003490</span></div>
+        <div class="stock-price mono">32,100원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/11(금) 거래범위 31,000~32,200원; 애프터마켓(NXT) 32,100원 +0.94%, 전일(12/10) 종가 31,800원 대비)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">항공운송</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 유가 급락(WTI -5.47%, 브렌트 8월來 첫 $85 붕괴)의 직접 수혜가 기대되는 국내 대표 항공주로, Delta Air Lines와 짝을 이루어 오일 쇼크의 수혜 테마를 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">11조 5,253억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">19.14배 · 1.07배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">28.17%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">40,417원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 매출+13.2%, 당기순이익+28.2% — 중동 리스크·고유가 속에서도 견조한 성장을 이어갔다. 오늘 유가 급락은 항공유 비용 절감으로 직결되는 명확한 호재다(FnGuide)</li>
+        <li>12개 기관 평균 목표주가 40,417원(Buy)이며, 최근(11/27) 삼성증권이 투자의견을 HOLD→BUY로 상향하며 목표가도 15.6% 올렸다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>3분기 영업이익은 오히려 -31.2% 감소해 인건비 등 비용 부담이 매출 성장을 상쇄하고 있다</li>
+        <li>아시아나항공 통합 시너지가 여전히 숫자로 완전히 증명되지 않은 상태라는 평가가 많다(iM증권 등)</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> 유가 급락은 즉각적인 비용 절감 효과를 내는 명확한 호재이나, 비용 구조 개선이 영업이익으로 이어지는지 다음 실적에서 확인이 필요하다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Delta Air Lines</span><span class="stock-code mono">NYSE:DAL</span></div>
+        <div class="stock-price mono">$85.58<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/11 종가, +6.76%; 애프터마켓 $85.95 +0.43%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">항공운송</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 유가 급락으로 가장 뜨거운 반응을 보인 美 대표 항공주로, 오일 쇼크가 실제로 주가에 반영되는 과정을 직접 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$56.00B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">17.08배 · 12.94배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Strong Buy(25명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$102.15(+19.36%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>오늘 유가 급락에 항공주들이 일제히 급등했고 델타는 6.76% 뛰었다 — 2025년 순이익+44.78%, 25명 애널리스트 평균 Strong Buy, 목표주가 $102.15(+19.36%)</li>
+        <li>버크셔 해서웨이가 3분기 델타 지분을 12% 늘려(5,730만→6,450만주) 보유를 확대한 사실이 최근 공개돼 '스마트머니'의 신뢰를 보여줬다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 FAA 전국 지상대기(ground stop)·자동화 시스템 장애로 수백 편이 지연되는 등 운영 이슈가 반복되고 있고, 항공업계 전반의 2027년 글로벌 수익 전망은 오히려 둔화를 경고하고 있다(TipRanks)</li>
+        <li>올해 EPS가 전년比 -29.4% 감소한 상태로, 유가 하락이 일시적 반등을 넘어 추세적으로 이어져야 실적 반영이 본격화될 것이다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> 유가 하락의 직접 수혜주이자 버크셔의 신뢰를 받는 종목이나, 운영 이슈 반복과 업계 전반의 2027년 수익 둔화 경고는 계속 주시해야 한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">현대건설</span><span class="stock-code mono">000720</span></div>
+        <div class="stock-price mono">78,800원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/11(금) 거래범위 76,600~79,700원; 애프터마켓(NXT) 78,800원 -1.99%, 전일(12/10) 종가 80,400원 대비)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">건설</span></div>
+      <p class="why"><b>선정 이유</b> — 오일 쇼크·항공주 열풍과 무관하게 조용히 움직이는 국내 대표 건설주로, D.R. Horton과 짝을 이루어 '비인기' 건설·주택 테마를 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">8조 6,412억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">19.85배 · 0.97배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">26.63%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">134,682원(3.95)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>3분기 누적 영업이익+24.4%, 당기순이익+27.1% 증가했고, 웨스팅하우스와 전략적 파트너십으로 유럽 원전 시장 진출을 확대하며 美 SMR·대형원전 신규 협력 제안도 받고 있다(FnGuide)</li>
+        <li>22개 기관 평균 목표주가 134,682원으로 현재가 대비 70% 이상의 상승여력을 제시한다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 1개월 -8.38%, 3개월 -42.48%로 단기·중기 모두 급격한 주가 조정을 겪고 있으며, 삼성증권은 최근(11/30) 목표가를 90,000원에서 75,000원으로 16.7% 하향했다</li>
+        <li>3분기 매출액은 오히려 -15.8% 감소해 수주 모멘텀이 매출로 이어지는 속도에 대한 의구심이 남아있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적으로 긍정적.</b> 원전·해외 수주 모멘텀과 저평가된 밸류에이션은 매력적이나, 단기 주가 급락과 매출 감소가 함께 나타나고 있어 변동성에 유의해야 한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">D.R. Horton</span><span class="stock-code mono">NYSE:DHI</span></div>
+        <div class="stock-price mono">$143.67<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/11 종가, +0.31%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">주택건설(홈빌더)</span></div>
+      <p class="why"><b>선정 이유</b> — 현대건설과 짝을 이루는 美 대표 홈빌더로, Fed의 지속적 긴축 기조 속에 주택 수요 회복이 지연되는 '비인기' 섹터의 현실을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$38.45B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">14.21배 · 16.53배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Hold(21명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$148.14(+3.11%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>FY2026 영업현금흐름 $3.5B, 주주환원 $4.1B(배당+바이백)으로 현금창출력은 견조하며, 로보틱 홈빌딩 등 비용 절감 기술에도 투자하고 있다</li>
+        <li>Fed 인상 사이클이 끝나고 금리가 내려가면 모기지 수요 회복의 최대 수혜주가 될 수 있다는 기대가 있다 — 버크셔 해서웨이도 최근 동종 홈빌더 레나(Lennar) 지분을 2배 가까이 확대했다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>FY2026 순이익이 전년比 -19.4% 감소했고, 11월 기존주택 판매가 2010년 이후 최저 속도(연율 349만 건)로 둔화되는 등 주택 수요 자체가 얼어붙어 있다</li>
+        <li>Fed가 2027년 추가 2회 인상을 예고한 만큼 모기지 금리(현재 7.30%)가 단기간에 내려가기 어려워, 21명 애널리스트 평균 의견도 Hold에 머물러 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 견조한 현금창출력은 긍정적이나, Fed의 지속적 긴축 기조 속에 주택 수요 회복은 아직 가시화되지 않고 있다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">12/14(월)</span><span>오라클(ORCL) 2분기(FY2027) 실적 발표(장마감 후) — AI 데이터센터 투자 지속 가능성 재평가의 분수령</span></li>
+      <li><span class="when mono">12/14(월)</span><span>FAA, 에어버스 A220 기종의 결빙 기상 조건 이륙 금지 시행 — 델타·젯블루 등 운항 영향 주시</span></li>
+      <li><span class="when mono">진행 중</span><span>이란戰 완화 여부(美 하원 결의안, 이스라엘 정치 변화)와 유가 추가 하락 가능성, Fed의 2027년 추가 긴축 경로</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-12</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
