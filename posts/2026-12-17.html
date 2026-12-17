@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-17</title>
+<meta name="description" content="美 증시가 전날 PPI發 급락분을 대부분 되돌리며 반등(VIX 25.40→21.89, -14% 급락)한 가운데, 코스피는 기관의 8,573억원 대량 순매수에 힘입어 2.26% 급등한 5,153.66로 마감했다 — 코스닥도 1.49% 동반 상승. 중동 유조선 공격 우려로 WTI가 장중 80달러를 넘어서며 국제유가도 급등했다. 원/달러는 1,345.90원으로 하루 만에 다시 강세 전환. HD현대중공업·ExxonMobil(인기테마), 유한양행·Pfizer(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Briefing</div>
+    <h1>기관 8,573억 사자에 코스피 2.26% 급등 — VIX는 하루 만에 14% 급락</h1>
+    <div class="date">2026년 12월 17일 목요일 · 코스피 5,153.66(+2.26%) · 코스닥 743.46(+1.49%)</div>
+    <p class="thesis">어제(수) 밤 美 증시가 전날 PPI發 급락분을 대부분 되돌리며 3대 지수 모두 반등(다우+0.39%·S&amp;P500+1.10%·나스닥+1.31%)했고, VIX는 23.77(수 마감)로 하루 만에 -6.4% 진정된 데 이어 오늘 새벽에는 21.89(-7.91%)까지 추가로 급락해 화요일 고점(25.40) 대비 이틀 만에 약 14% 빠졌다. 이 안도 랠리를 타고 코스피는 113.97포인트(2.26%) 급등한 5,153.66로 마감했다 — 기관이 8,573억원을 순매수하며 지수를 강하게 끌어올렸고, 개장 직후 장중 고점(5,192.30)을 찍은 뒤 오후 들어 상승폭을 다소 반납했다. 코스닥도 1.49% 동반 상승했다. 한편 중동 지역에서 유조선 공격이 격화되며 걸프 지역 해상 운송 리스크가 부각돼 WTI 가격이 장중 한때 배럴당 80달러를 넘어섰다(USO +3.89%) — 美 원유재고도 예상외로 감소해 공급 측 우려를 더했다. 원/달러 환율은 1,345.90원으로 전날의 약세를 하루 만에 되돌렸다. 오늘은 중동 리스크發 해상운송 수요 증가가 기대되는 HD현대중공업·ExxonMobil(인기테마), 특허절벽 우려에 급락한 유한양행·Pfizer(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>코스피, 기관 8,573억 순매수에 2.26% 급등 — 5,150선 회복</strong>
+      <p>코스피는 오늘 전 거래일보다 113.97포인트(2.26%) 오른 5,153.66에 마감했다. 美 증시 반등과 VIX 급락에 힘입어 개장 직후 5,192.30까지 오르며 당일 고가를 찍었고, 기관이 8,573억원을 순매수하며 상승을 주도했다. 외국인(-4,270억원)과 개인(-4,560억원)은 순매도했다.</p>
+      <span class="src">네이버페이증권 시황 2026-12-17</span>
+    </div>
+    <div class="news-item">
+      <strong>VIX, 이틀 만에 14% 급락 — 화요일 PPI 충격 빠르게 소화</strong>
+      <p>CBOE 변동성지수(VIX)는 화요일(12/15) 25.40까지 치솟았다가 수요일(12/16) 23.77로 마감했고, 오늘 새벽(현지시간)에는 21.89(-7.91%)까지 추가로 떨어졌다. 美 증시가 PPI發 하락분을 대부분 되돌리며 반등하자 투자자들의 불안 심리도 빠르게 가라앉는 모습이다.</p>
+      <span class="src">CNBC 2026-12-17</span>
+    </div>
+    <div class="news-item">
+      <strong>중동 유조선 공격 격화 — WTI 장중 80달러 돌파, 걸프 해상운송 리스크 부각</strong>
+      <p>중동 지역에서 유조선을 겨냥한 공격이 확대되며 걸프 지역 공급 차질 우려가 재부각됐다. WTI 가격은 이 여파로 장중 한때 배럴당 80달러를 넘어섰고, 美 원유재고도 전주 대비 210만 배럴 감소해(예상은 120만 배럴 증가) 공급 측 우려를 더했다. 골드만삭스는 호르무즈 해협 운송 차질이 각국의 에너지 투자 확대를 가속화할 것으로 전망했다.</p>
+      <span class="src">Reuters, WSJ 2026-12-17</span>
+    </div>
+    <div class="news-item">
+      <strong>G20 마이애미서 트럼프·시진핑 "의전은 성대, 실질 성과는 미미" — 美中 무역휴전 내년 1/10 만료 앞두고 불확실</strong>
+      <p>G20 마이애미 정상회의에서 트럼프 대통령이 시진핑 주석에게 극진한 의전을 베풀었으나, 양측 회담에서 구체적 성과는 거의 나오지 않았다고 외신들이 평가했다. 美中 무역휴전은 내년 1월 10일 만료를 앞두고 있어, 기술·수출통제를 둘러싼 갈등이 재점화될 가능성이 남아있다.</p>
+      <span class="src">AP, SCMP 2026-12-15·17</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,153.66</td><td class="chg up">+2.26%</td><td class="plain">개인-4,560억 외국인-4,270억 기관+8,573억</td></tr>
+          <tr><td>코스닥</td><td>743.46</td><td class="chg up">+1.49%</td><td class="plain">개인-1,362억 외국인+351억 기관+900억</td></tr>
+          <tr><td>다우 (12/16 마감)</td><td>47,931</td><td class="chg up">+0.39%</td><td class="plain">美 증시 미마감, 수요일 확정치(DIA 환산)</td></tr>
+          <tr><td>S&amp;P500 (12/16 마감)</td><td>6,973</td><td class="chg up">+1.10%</td><td class="plain">美 증시 미마감, 수요일 확정치(SPY 환산)</td></tr>
+          <tr><td>나스닥 (12/16 마감)</td><td>23,409</td><td class="chg up">+1.31%</td><td class="plain">美 증시 미마감, 수요일 확정치(ONEQ 환산)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">국내 증시는 오늘(목) 실시간 마감 수치다. 美 증시는 발행 시점(한국시간 저녁) 기준 정규장이 아직 시작되지 않아 수요일(12/16) 확정 마감치를 그대로 표기했다 — PPI 충격에서 빠르게 회복하며 3대 지수 모두 반등했다. 오늘 밤 DIA·SPY 프리마켓은 각각 +0.62%·+1.27%로 추가 상승 시도 중이다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">23.8</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 23.77(수요일 마감, 전일 대비 -1.63pt·-6.42%)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 오늘(목) 美 정규장 개장 전 이른 시간대에는 21.89(-7.91%)까지 추가로 진정되며 20선에 바짝 다가섰다 — 화요일 고점(25.40) 대비 이틀 만에 약 14% 급락한 수치다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (오늘 19:01 KST 실시간)</dt><dd>1,345.90원 (-0.78%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/16 마감)</dt><dd>$335.09 (-1.19%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/16 마감)</dt><dd>$132.34 (+3.89%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 전날 1,356원대까지 올랐다가 하루 만에 1,345원대로 되돌리며 위험자산 선호 회복을 반영했다. 금은 달러 강세·Fed 긴축 기대 지속에 하락했으나, 유가는 중동 지정학적 리스크 격화로 급등했다 — 오늘 밤에도 걸프 지역 공격 우려가 이어지며 WTI가 추가 상승 중이다(USO 프리마켓 +1.19%).</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>HD현대중공업</b> — 컨센서스 목표주가 562,522원(23개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>ExxonMobil</b> — 컨센서스 목표주가 $183.35(27명 애널리스트 평균, +24.81% 상승여력), 투자의견 Buy.</li>
+      <li style="padding-left:0;"><b>유한양행</b> — 컨센서스 목표주가 117,500원(14개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Pfizer</b> — 컨센서스 목표주가 $29.99(28명 애널리스트 평균, +17.61% 상승여력), 투자의견 Buy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">HD현대중공업</span><span class="stock-code mono">329180</span></div>
+        <div class="stock-price mono">261,500원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (전일(12/16) 종가 264,000원; 오늘 거래범위 255,500~270,500원; 장마감 후 NXT 261,500원 -0.95%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">조선·해양플랜트</span></div>
+      <p class="why"><b>선정 이유</b> — 중동 지정학적 불안으로 물류 비효율이 확대되며 선박 수요가 늘고 있는 국내 대표 조선사로, ExxonMobil과 짝을 이루는 에너지·해상운송 테마로 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">27조 4,473억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">9.95배 · 2.46배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">13.35%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">562,522원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 매출+45.3%, 영업이익+94.5%, 당기순이익+110.6% 급증했다 — 중동 지역 지정학적 불안으로 물류 비효율이 확대되며 선박 수요가 증가하고 있고, 노후 선박 교체·친환경 선박 전환 수요로 신조선가가 높은 수준을 유지하고 있다(FnGuide)</li>
+        <li>23개 기관 평균 목표주가 562,522원(Buy)으로 현재가 대비 2배 이상의 상승여력이 제시돼 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 3개월 -40.07%, 6개월 -62.18%로 조정폭이 매우 컸고, 다수 증권사가 최근 목표가를 큰 폭(-20~56%)으로 하향 조정했다</li>
+        <li>조선업 특성상 수주·인도 일정에 따른 분기별 실적 변동성이 크고, 임단협 등 노무 이슈도 잠재 변수다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 유의.</b> 중동 리스크發 선박 수요 증가와 높은 신조선가가 우호적이나, 최근 큰 폭의 조정과 목표가 하향을 함께 감안해야 한다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">ExxonMobil</span><span class="stock-code mono">NYSE:XOM</span></div>
+        <div class="stock-price mono">$146.90<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/16 종가, +0.18%; 프리마켓 $148.15 +0.85%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">석유·가스 메이저</span></div>
+      <p class="why"><b>선정 이유</b> — HD현대중공업과 짝을 이루는 美 대표 에너지 메이저로, 오늘 급등한 국제유가·중동 지정학적 리스크 테마를 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$599.24B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">15.14배 · 10.57배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(27명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$183.35(+24.81%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>파푸아뉴기니 LNG 프로젝트에 145억 달러 규모 최종투자결정(FID)을 내렸고, 가이아나 생산량이 조만간 하루 100만 배럴을 돌파할 전망이다 — 2027년 생산목표 하루 500만boe, 200억 달러 규모 자사주 매입 계획도 유지하고 있다</li>
+        <li>27명 애널리스트 평균 Buy, 배당수익률 2.91%로 꾸준한 주주환원도 매력적이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>美 상원의원들이 이란戰 기간 중 유가 급등에 따른 초과이익에 대해 '횡재세' 가능성을 거론하며 압박하고 있다</li>
+        <li>러시아 사할린-1 지분 매각 시한이 2028년으로 재연기되는 등 지정학적 리스크 관련 불확실성도 남아있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> 유가 상승과 생산 확대 모멘텀이 우호적이나, 횡재세 등 정치적 리스크를 함께 주시해야 한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">유한양행</span><span class="stock-code mono">000100</span></div>
+        <div class="stock-price mono">75,200원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (전일(12/16) 종가 74,800원; 오늘 거래범위 74,400~75,700원; 장마감 후 NXT 75,200원 +0.53%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">제약</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 급등 장세에서 소외된 국내 대표 제약주로, 특허절벽 우려로 급락한 Pfizer와 짝을 이루는 '비인기' 제약 테마로 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">5조 5,359억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">37.09배 · 2.30배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">20.99%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">117,500원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 매출+7.9%, 영업이익+39.1%, 당기순이익+48.2% 증가했다 — 비소세포폐암 치료제 렉라자(레이저티닙)의 글로벌 시장 확대가 실적을 견인하고 있다(FnGuide)</li>
+        <li>14개 기관 평균 목표주가 117,500원(Buy)으로 현재가 대비 56% 이상 상승여력이 제시돼 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 1개월 -7.77%로 단기 조정이 있었고, PER 37배 수준으로 밸류에이션 부담이 있다</li>
+        <li>레이저티닙 기술이전 로열티 성장 속도가 더딜 수 있다는 우려가 일부 증권사 리포트에서 제기됐다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적(방어주).</b> 렉라자 중심의 실적 성장이 견조하나, 높은 밸류에이션과 로열티 성장 속도를 함께 주시해야 한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Pfizer</span><span class="stock-code mono">NYSE:PFE</span></div>
+        <div class="stock-price mono">$25.50<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/16 종가, -4.10%; 프리마켓 $25.45 -0.20%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">제약</span></div>
+      <p class="why"><b>선정 이유</b> — 유한양행과 짝을 이루는 美 대표 제약주로, 특허절벽 우려로 이틀 연속 급락한 흐름을 조명하기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$145.35B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">36.33배 · 9.05배</div></div>
+        <div class="f"><div class="k">배당수익률</div><div class="v">6.75%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$29.99(+17.61%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>다발성골수종 치료제 ELREXFIO의 3상 임상에서 1차 평가지표를 충족해 12개월 무진행 생존율이 74.1%(대조군 48.3%)로 나타나는 등 긍정적 데이터가 이어지고 있다</li>
+        <li>배당수익률 6.75%의 고배당이 매력적이고, Forward PER 9.05배로 밸류에이션 부담은 제한적이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>엘리퀴스·입랜스 등 특허 만료로 2027년 매출 가이던스가 580~610억 달러로 시장 예상을 밑돌며 이틀간 주가가 약 8% 급락했다 — 2028년이 매출·EPS 저점이 될 것으로 전망된다</li>
+        <li>2025년 순이익이 전년대비 -3.24% 감소했고, 신약 성장이 기존 블록버스터 특허절벽을 상쇄하기까지 시간이 필요하다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적(고배당 방어주).</b> 높은 배당과 파이프라인 모멘텀이 매력적이나, 특허절벽에 따른 2027~2028년 실적 공백을 감안해야 한다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">진행 중</span><span>중동 유조선 공격 격화·걸프 해상운송 리스크, WTI 추가 상승 여부</span></li>
+      <li><span class="when mono">진행 중</span><span>美中 무역휴전 내년 1/10 만료 앞둔 협상 전개, G20 이후 후속 조치 주목</span></li>
+      <li><span class="when mono">12/18(금)</span><span>VIX 20선 하향 돌파 여부 — 안정(15~20) 구간 진입 시 시장 심리 추가 개선 신호</span></li>
+      <li><span class="when mono">진행 중</span><span>우크라이나戰 성탄절 휴전(12/24~26) 러시아 동의 여부</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-17</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
