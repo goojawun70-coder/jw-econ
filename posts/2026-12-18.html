@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-18</title>
+<meta name="description" content="어젯밤 美 상무장관 러트닉의 상원 청문회 발언이 엔비디아 수출통제 규제 리스크를 완화시키며 나스닥이 4.14% 폭등했다 — 엔비디아+11.75%, AMD+11.6%, 브로드컴+7.87%. VIX는 화요일 고점(25.40) 대비 이틀 만에 20.38까지 급락했다. 코스피는 어제 2.26% 급등에 이어 오늘은 숨 고르기(-0.06%), 코스닥은 0.47% 상승. 이란의 유조선 동시다발 공격에 WTI는 다시 80달러를 넘어섰다. 삼성전기·NVIDIA(인기테마), 오뚜기·Campbell's(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Daily Briefing</div>
+    <h1>러트닉 발언에 엔비디아 +11.75%, 나스닥 4.14% 폭등 — 코스피는 숨 고르기</h1>
+    <div class="date">2026년 12월 18일 금요일 · 코스피 5,150.48(-0.06%) · 코스닥 746.92(+0.47%)</div>
+    <p class="thesis">어젯밤(현지시간 목요일) 美 상무장관 하워드 러트닉이 상원 은행위원회 청문회에서 엔비디아 수출통제 이슈에 대해 젠슨 황 CEO를 적극 옹호하는 발언을 내놓으며 반도체주 전반의 규제 리스크 우려를 크게 완화시켰다 — 그 결과 엔비디아가 11.75% 급등(종가 $137.77)했고, AMD +11.6%, 브로드컴 +7.87%, 필라델피아 반도체지수는 8% 넘게 치솟았다. 이 여파로 나스닥종합지수는 4.14% 폭등했고 S&amp;P500 +3.19%, 다우 +2.21%도 동반 상승했다 — 이틀 연속 반등으로 화요일의 PPI發 급락분을 완전히 만회했다. VIX는 화요일 고점(25.40) 대비 이틀 만에 20.38까지 급락해 '경계' 구간 하단에 바짝 다가섰다. 코스피는 어제 2.26% 급등에 따른 차익실현 속에 오늘은 장중 한때 5,236.44까지 올랐다가 결국 보합권(-0.06%)에서 마감했고, 코스닥은 0.47% 소폭 상승했다. 한편 이란이 하루 동안 최소 8척의 유조선을 공격하며 전쟁 발발 이후 최대 규모의 공격을 가해 WTI 가격이 다시 배럴당 80달러를 넘어섰다. 오늘은 간밤 반도체 랠리를 주도한 테마에 맞춰 삼성전기·NVIDIA(인기테마), 증권가 관심에서 벗어난 오뚜기·Campbell's(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>러트닉 상무장관, 상원 청문회서 젠슨 황 옹호 — 나스닥 4.14% 폭등</strong>
+      <p>하워드 러트닉 美 상무장관은 어젯밤 상원 은행위원회 청문회에서 엔비디아 AI칩 밀수출 논란과 관련된 질의에 대해 젠슨 황 CEO를 적극 옹호하며, 사건의 중심 인물인 중국계 사업가 앨리스 황에 대한 기소가 임박했다고 밝혔다. 이 발언으로 규제 리스크 우려가 완화되며 엔비디아가 11.75%, AMD가 11.6%, 브로드컴이 7.87% 급등했고 나스닥종합지수는 4.14% 폭등했다. S&amp;P500 +3.19%, 다우 +2.21%도 함께 올랐다.</p>
+      <span class="src">CNBC, Bloomberg, Invezz 2026-12-17</span>
+    </div>
+    <div class="news-item">
+      <strong>VIX, 화요일 고점 대비 이틀 만에 20.38까지 급락</strong>
+      <p>CBOE 변동성지수(VIX)는 화요일(12/15) 25.40까지 치솟았다가 반도체 랠리에 힘입어 목요일(12/17) 20.38로 급락했다. '안정'(15~20) 구간 바로 위까지 내려온 수준으로, 시장의 공포 심리가 빠르게 해소되고 있음을 보여준다.</p>
+      <span class="src">CNBC 2026-12-18</span>
+    </div>
+    <div class="news-item">
+      <strong>이란, 하루 새 유조선 최소 8척 공격 — 전쟁 발발 이후 최대 규모</strong>
+      <p>로이터에 따르면 이란이 중동 전역에서 하루 동안 최소 8척의 유조선을 공격해, 2월 美-이스라엘-이란 전쟁 발발 이후 단일 최대 규모의 공격으로 기록됐다. 이 여파로 WTI 가격은 다시 배럴당 80달러를 넘어섰다. 안보 분석가들은 美 해군의 봉쇄로 석유 수입이 고갈된 이란이 공격을 더욱 확대할 가능성이 크다고 경고했다.</p>
+      <span class="src">Reuters 2026-12-17</span>
+    </div>
+    <div class="news-item">
+      <strong>코스피, 어제 급등 뒤 숨 고르기 — 장중 5,236까지 올랐다 반납</strong>
+      <p>코스피는 오늘 전일比 3.18포인트(0.06%) 소폭 내린 5,150.48에 마감했다. 어제(목) 기관 매수에 힘입은 2.26% 급등 이후 차익실현 매물이 나오며, 장중 한때 5,236.44까지 올랐던 상승폭을 대부분 반납했다. 기관은 4,409억원 순매수를 이어갔으나 개인·외국인이 매도 우위였다.</p>
+      <span class="src">네이버페이증권 시황 2026-12-18</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,150.48</td><td class="chg down">-0.06%</td><td class="plain">개인-2,283억 외국인-2,818억 기관+4,409억</td></tr>
+          <tr><td>코스닥</td><td>746.92</td><td class="chg up">+0.47%</td><td class="plain">개인-1,479억 외국인+740억 기관+1,037억</td></tr>
+          <tr><td>다우 (12/17 마감)</td><td>48,978</td><td class="chg up">+2.21%</td><td class="plain">美 증시 미마감, 목요일 확정치</td></tr>
+          <tr><td>S&amp;P500 (12/17 마감)</td><td>7,197</td><td class="chg up">+3.19%</td><td class="plain">美 증시 미마감, 목요일 확정치</td></tr>
+          <tr><td>나스닥 (12/17 마감)</td><td>24,420</td><td class="chg up">+4.14%</td><td class="plain">美 증시 미마감, 목요일 확정치</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">국내 증시는 오늘(금) 실시간 마감 수치다. 美 증시는 발행 시점(한국시간 저녁) 기준 정규장이 아직 시작되지 않아 목요일(12/17) 확정 마감치를 그대로 표기했다(복수 언론 교차 확인) — 러트닉 발언發 반도체 랠리로 2거래일 연속 급등하며 화요일 PPI 충격을 완전히 만회했다. 다만 목요일 美 장마감 후 마이크론 실적 발표 직후 시간외 거래에서 엔비디아·AMD·브로드컴이 각각 2% 안팎 반납하며 숨 고르기 조짐도 보였다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-caution">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">20.4</span>
+        <span class="vix-label">경계</span>
+      </div>
+      <p class="vix-msg">VIX 20.38(목요일 마감, 전일 대비 -3.39pt·-14.26%)로 변동성이 확대되고 있습니다. 시장 불확실성에 유의하세요.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 20.38은 '안정'(15~20) 구간 바로 위에 근접한 수준으로, 오늘(금) 美 정규장 개장 전 이른 시간대에는 20.81(+2.11%)로 소폭 반등하며 20선 공방을 이어가고 있다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (오늘 19:00 KST 실시간)</dt><dd>1,347.00원 (+0.39%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/17 마감)</dt><dd>$339.19 (+1.22%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/17 마감)</dt><dd>$136.02 (+2.78%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 1,347원대로 소폭 다시 약세를 보였다. 금은 위험자산 선호 회복 속에서도 저가매수세 유입에 반등했고, 유가는 이란의 유조선 동시다발 공격 여파로 급등했다 — WTI는 3거래일 연속 80달러선 안팎에서 공급 리스크를 반영하고 있다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>삼성전기</b> — 컨센서스 목표주가 2,094,737원(19개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>NVIDIA</b> — 컨센서스 목표주가 $232.07(65명 애널리스트 평균, +68.45% 상승여력), 투자의견 Buy.</li>
+      <li style="padding-left:0;"><b>오뚜기</b> — 최근 3개월 이내 제시된 증권사 의견 없음(커버리지 공백).</li>
+      <li style="padding-left:0;"><b>Campbell's</b> — 컨센서스 목표주가 $21.21(20명 애널리스트 평균, +6.64% 상승여력), 투자의견 Hold.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">삼성전기</span><span class="stock-code mono">009150</span></div>
+        <div class="stock-price mono">981,000원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (전일(12/17) 종가 976,000원; 오늘 거래범위 963,000~1,036,000원; 장마감 후 NXT 981,000원 +0.51%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">전자부품·AI서버</span></div>
+      <p class="why"><b>선정 이유</b> — 간밤 반도체 랠리의 핵심 수혜가 기대되는 국내 AI서버 부품주로, NVIDIA와 짝을 이루는 인기 테마로 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">73조 2,745억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR</div><div class="v">43.38배 · 6.42배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">35.35%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">2,094,737원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 영업이익+109.5%, 당기순이익+113.8% 급증했다 — AI 서버·데이터센터용 고부가 MLCC 수요 확대와 전장용 고온·고신뢰성 제품 공급이 실적을 이끌고 있다(FnGuide)</li>
+        <li>어제 하루에만 +3.17% 상승했고, 19개 기관 평균 목표주가는 현재가 대비 2배 이상의 상승여력을 제시하고 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 3개월 -26.62%, 6개월 -51.97%로 조정폭이 매우 컸고, 키움증권(-46.43%)·SK증권(-32.50%) 등 다수 증권사가 최근 목표가를 대폭 하향했다</li>
+        <li>PER 43배(2026E)로 밸류에이션 부담이 상당해 반도체 랠리 되돌림 시 변동성이 클 수 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 고변동성.</b> AI 서버 부품 수요 확대라는 구조적 성장은 유효하나, 최근 급격한 조정과 목표가 하향을 함께 감안해야 한다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">NVIDIA</span><span class="stock-code mono">NASDAQ:NVDA</span></div>
+        <div class="stock-price mono">$137.77<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/17 종가, +11.75%; 프리마켓 $135.50 -1.65%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">AI 반도체</span></div>
+      <p class="why"><b>선정 이유</b> — 삼성전기와 짝을 이루는 오늘의 핵심 종목으로, 러트닉 장관의 옹호 발언으로 규제 리스크가 완화되며 급등한 美 AI 반도체 대장주다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$3.32T</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">14.80배 · 9.56배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Buy(65명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$232.07(+68.45%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm)+93.3%, 순이익+128.1% 급증했고, 러트닉 상무장관의 청문회 발언으로 대중(對中) 수출통제 관련 규제 불확실성이 크게 완화됐다</li>
+        <li>65명 애널리스트 평균 Buy, Forward PER 9.56배로 실적 대비 밸류에이션 부담은 제한적이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>마이크론 실적 발표 직후 시간외 거래에서 -2.1% 반납하는 등 랠리 지속성에 대한 의문이 남아있고, 中 화웨이는 2027년 AI칩 생산량을 2배로 늘릴 계획이어서 경쟁 심화 우려도 있다</li>
+        <li>젠슨 황 CEO 거취를 둘러싼 불확실성과 칩 밀수출 스캔들 관련 정치적 리스크가 완전히 해소된 것은 아니다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 변동성 유의.</b> 규제 리스크 완화와 AI 수요 모멘텀은 강력하나, 하루 11%대 급등 후 되돌림 가능성에 유의해야 한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">오뚜기</span><span class="stock-code mono">007310</span></div>
+        <div class="stock-price mono">307,000원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (전일(12/17) 종가 306,000원; 오늘 거래범위 302,500~308,500원; 장마감 후 NXT 307,000원 +0.33%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">식품·라면</span></div>
+      <p class="why"><b>선정 이유</b> — 오늘 반도체 랠리 열풍과 정반대로 최근 3개월간 증권사 커버리지가 전무한 국내 대표 식품주로, Campbell's와 짝을 이루는 '비인기' 테마로 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">1조 2,304억원</div></div>
+        <div class="f"><div class="k">PER(trailing) · PBR</div><div class="v">17.72배 · 0.51배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">10.79%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v">컨센서스 없음</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>K-라면의 글로벌 인기에 힘입어 해외 시장 특화 제품을 확대하고 있고, 2026년 일본 도쿄에 오뚜기재팬을 설립하는 등 아시아·북미 시장 공략을 강화하고 있다(FnGuide)</li>
+        <li>PBR 0.51배로 자산가치 대비 저평가 상태이며, 현금배당수익률 2.94%의 안정적 배당도 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>2026년 3분기 누적 영업이익 -10.8%, 당기순이익 -14.7% 감소했고, 최근 3개월간 제시된 증권사 목표주가·투자의견이 전혀 없어 시장의 관심에서 완전히 벗어나 있다</li>
+        <li>유동주식비율이 35.77%로 낮아 거래량이 희박하고(오늘 거래대금 약 15억원), 주가 변동성이 수급에 민감할 수 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 해외 매출 확대와 저평가 매력은 있으나, 실적 둔화와 증권가 무관심이 발목을 잡고 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">Campbell's</span><span class="stock-code mono">NASDAQ:CPB</span></div>
+        <div class="stock-price mono">$19.89<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/17 종가, -1.34%; 프리마켓 $20.05 +0.80%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">식품·수프</span></div>
+      <p class="why"><b>선정 이유</b> — 오뚜기와 짝을 이루는 美 대표 식품주로, AI 반도체 랠리에서 소외된 경기방어주의 흐름을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$5.95B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">20.70배 · 11.55배</div></div>
+        <div class="f"><div class="k">배당수익률</div><div class="v">5.03%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v">$21.21(+6.64%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>1분기(FY2027) 조정EPS 45센트로 컨센서스(42센트)를 상회했고, 식사·음료 부문 성장이 스낵 부문 부진을 상쇄하며 연간 가이던스를 유지했다</li>
+        <li>배당수익률 5.03%의 고배당이 매력적이며, Forward PER 11.55배로 밸류에이션 부담은 제한적이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>스낵 부문 영업이익이 60% 급감하는 등 턴어라운드가 더디고, 20명 애널리스트 평균 투자의견이 Hold에 그친다 — 최근 베어리시한 풋옵션 거래량이 평소의 4배로 급증했다</li>
+        <li>2026회계연도 매출이 전년대비 -4.96%, 순이익 -33.89% 감소하는 등 실적 둔화가 이어지고 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적(고배당 방어주).</b> 높은 배당과 낮은 밸류에이션은 매력적이나, 스낵 부문 부진과 베어리시한 옵션 흐름을 함께 주시해야 한다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">진행 중</span><span>마이크론 실적 발표 후 반도체 랠리 지속 여부 — 목요일 시간외 엔비디아·AMD·브로드컴 반납 흐름 주목</span></li>
+      <li><span class="when mono">진행 중</span><span>이란의 유조선 공격 격화·걸프 해상운송 리스크, WTI 80달러대 안착 여부</span></li>
+      <li><span class="when mono">진행 중</span><span>VIX 20선 하향 돌파 시 '안정' 구간 진입 여부 — 시장 심리 추가 개선 신호</span></li>
+      <li><span class="when mono">진행 중</span><span>우크라이나戰 성탄절 휴전(12/24~26) 러시아 동의 여부</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-18</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
