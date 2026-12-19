@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jw경제 · 2026-12-19</title>
+<meta name="description" content="주말 특집 — VIX가 하루 만에 '안정' 구간(17.39)으로 급락하며 美 증시가 3일 연속 상승(나스닥 주간 +5.5%)했다. 다만 마이크론의 보수적 가이던스로 메모리주는 약세를 보여 반도체 랠리 내부 디커플링이 나타났다. 코스피·코스닥은 금요일(12/18) 거래 기준 보합권 마감, 오늘(토)은 국내 증시 휴장. 삼성전자·Broadcom(인기테마), 한국가스공사·General Mills(비인기업종) 4종목 심층 분석">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root{
+    --paper:#F2F4EF;
+    --surface:#FFFFFF;
+    --surface-2:#EAEDE7;
+    --ink:#17231F;
+    --ink-soft:#4B5B54;
+    --ink-faint:#7C8A82;
+    --brand:#1F6E52;
+    --brand-ink:#0F4A36;
+    --brand-soft:#DCEAE2;
+    --gold:#9A7226;
+    --gold-soft:#F1E6CC;
+    --rise:#B5382C;
+    --fall:#2A5EA8;
+    --line:rgba(23,35,31,0.14);
+    --line-strong:rgba(23,35,31,0.28);
+    --shadow: 0 1px 2px rgba(23,35,31,0.06), 0 8px 24px rgba(23,35,31,0.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+      --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+      --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+      --gold:#D8AE5C; --gold-soft:#3A3018;
+      --rise:#E27164; --fall:#7FACE0;
+      --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1512; --surface:#151E19; --surface-2:#1C2822;
+    --ink:#E9EFEA; --ink-soft:#A6B6AD; --ink-faint:#75857C;
+    --brand:#57B78E; --brand-ink:#8FD6B6; --brand-soft:#1B3A2C;
+    --gold:#D8AE5C; --gold-soft:#3A3018;
+    --rise:#E27164; --fall:#7FACE0;
+    --line:rgba(233,239,234,0.14); --line-strong:rgba(233,239,234,0.26);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace; font-variant-numeric: tabular-nums; letter-spacing:-0.01em;}
+  a{color:var(--brand-ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brand); outline-offset:2px; border-radius:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  .page{max-width:760px;margin:0 auto;padding:0 20px 96px;}
+  .back{display:inline-flex; align-items:center; gap:6px; margin-top:28px; font-size:13px; font-weight:700; color:var(--ink-soft); text-decoration:none;}
+  .back:hover{color:var(--brand-ink);}
+
+  .masthead{padding:20px 0 28px; border-bottom:2px solid var(--ink);}
+  .masthead .kicker{display:flex; align-items:center; gap:10px; font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand-ink); margin-bottom:14px;}
+  .masthead .kicker::before{content:""; width:22px;height:2px;background:var(--brand);display:inline-block;}
+  .masthead h1{font-size:clamp(28px,5vw,38px); font-weight:800; letter-spacing:-0.01em; margin:0 0 12px; text-wrap:balance;}
+  .masthead .date{font-size:14px; color:var(--ink-soft); font-weight:600;}
+  .masthead .thesis{margin-top:18px; font-size:17px; color:var(--ink-soft); max-width:62ch; text-wrap:balance;}
+
+  section{padding:36px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px;}
+  .eyebrow .label-kr{font-size:20px; font-weight:800; letter-spacing:-0.01em;}
+  .eyebrow .label-en{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint);}
+
+  .news-item{padding:14px 0; border-top:1px solid var(--line);}
+  .news-item:first-child{border-top:none;padding-top:0;}
+  .news-item p{margin:6px 0 0; color:var(--ink-soft); font-size:15px;}
+  .news-item .src{display:inline-block; margin-top:8px; font-size:12.5px; color:var(--ink-faint);}
+  .news-item strong{font-weight:700;}
+
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.idx th{text-align:left; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); padding:0 10px 10px 0; border-bottom:1px solid var(--line-strong);}
+  table.idx td{padding:11px 10px 11px 0; border-bottom:1px solid var(--line); vertical-align:baseline;}
+  table.idx tr:last-child td{border-bottom:none;}
+  .chg{font-weight:700;}
+  .chg.up{color:var(--rise);}
+  .chg.down{color:var(--fall);}
+  .tbl-wrap{overflow-x:auto;}
+  .plain{font-family:'Pretendard Variable',sans-serif;letter-spacing:normal;color:var(--ink-soft);}
+
+  dl.stat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0;}
+  dl.stat-grid .stat{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:12px 14px;}
+  dl.stat-grid dt{font-size:11px; color:var(--ink-faint); font-weight:700; letter-spacing:0.04em; margin-bottom:4px;}
+  dl.stat-grid dd{margin:0; font-size:15px; font-weight:700;}
+
+  .stock{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--brand); border-radius:8px; padding:22px 22px 20px; margin-bottom:18px; box-shadow:var(--shadow);}
+  .stock.tag-nonpop{border-left-color:var(--gold);}
+  .stock-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;}
+  .stock-name{font-size:18px; font-weight:800;}
+  .stock-code{font-size:13px; color:var(--ink-faint); font-weight:500; margin-left:6px;}
+  .stock-price{font-size:17px; font-weight:800; white-space:nowrap;}
+  .tags{display:flex; gap:6px; margin:8px 0 0;}
+  .tag{font-size:11px; font-weight:700; padding:3px 9px; border-radius:99px; letter-spacing:0.02em;}
+  .tag.pop{background:var(--brand-soft); color:var(--brand-ink);}
+  .tag.nonpop{background:var(--gold-soft); color:var(--gold);}
+  .tag.market{background:var(--surface-2); color:var(--ink-soft);}
+  .why{margin:14px 0 0; font-size:14.5px; color:var(--ink-soft);}
+  .why b{color:var(--ink); font-weight:700;}
+
+  .fin-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0 0;}
+  .fin-grid .f{border-top:1px solid var(--line); padding-top:8px;}
+  .fin-grid .f .k{font-size:11px; color:var(--ink-faint); font-weight:600;}
+  .fin-grid .f .v{font-size:14.5px; font-weight:700; margin-top:2px;}
+
+  .points{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px;}
+  .points li{font-size:14.5px; color:var(--ink-soft); padding-left:18px; position:relative;}
+  .points.pos li::before{content:"+"; position:absolute; left:0; color:var(--brand); font-weight:800;}
+  .points.risk li::before{content:"–"; position:absolute; left:0; color:var(--rise); font-weight:800;}
+  .subhead{font-size:12px; font-weight:700; letter-spacing:0.04em; color:var(--ink-faint); margin:16px 0 4px;}
+  .verdict{margin-top:16px; padding:12px 14px; border-radius:6px; background:var(--surface-2); font-size:14px; color:var(--ink-soft);}
+  .verdict b{color:var(--ink);}
+
+  .cal{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cal li{display:flex; gap:14px; font-size:14.5px;}
+  .cal .when{flex:0 0 84px; color:var(--ink-faint); font-weight:700; font-size:13px;}
+
+  .vix-card{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:20px 22px; box-shadow:var(--shadow);}
+  .vix-top{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .vix-light{width:14px; height:14px; border-radius:50%; display:inline-block; flex:0 0 auto;}
+  .vix-value{font-size:28px; font-weight:800; letter-spacing:-0.01em;}
+  .vix-label{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--surface-2); letter-spacing:0.02em;}
+  .vix-msg{margin:14px 0 0; font-size:15px; font-weight:600;}
+  .vix-note{margin:10px 0 0; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  .vix-low{border-left-color:var(--fall);} .vix-low .vix-light{background:var(--fall);} .vix-low .vix-label,.vix-low .vix-msg{color:var(--fall);}
+  .vix-stable{border-left-color:var(--brand);} .vix-stable .vix-light{background:var(--brand);} .vix-stable .vix-label,.vix-stable .vix-msg{color:var(--brand-ink);}
+  .vix-caution{border-left-color:var(--gold);} .vix-caution .vix-light{background:var(--gold);} .vix-caution .vix-label,.vix-caution .vix-msg{color:var(--gold);}
+  .vix-fear{border-left-color:var(--rise);} .vix-fear .vix-light{background:var(--rise);} .vix-fear .vix-label,.vix-fear .vix-msg{color:var(--rise);}
+
+  .disclaimer{margin-top:36px; padding:16px 18px; border:1px solid var(--line-strong); border-radius:8px; font-size:13px; color:var(--ink-faint); line-height:1.6;}
+  footer.page-foot{padding-top:32px; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:var(--ink-faint); flex-wrap:wrap; gap:10px;}
+  footer.page-foot a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong);}
+
+  @media (max-width:520px){
+    dl.stat-grid{grid-template-columns:1fr 1fr;}
+    .fin-grid{grid-template-columns:1fr 1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="../index.html">← Jw경제</a>
+
+  <header class="masthead">
+    <div class="kicker">Jw Economy · Weekend Special</div>
+    <h1>VIX, 하루 만에 '안정' 구간 진입(17.39) — AI 반도체 랠리 3일째, 코스피는 보합 마감</h1>
+    <div class="date">2026년 12월 19일 토요일 · 주말 특집 · 코스피 5,150.48(-0.06%, 12/18 금 마감) · 코스닥 746.92(+0.47%, 12/18 금 마감)</div>
+    <p class="thesis">美 증시는 러트닉 장관의 엔비디아 옹호 발언 이후 3거래일 연속 상승을 이어가며 한 주를 마쳤다 — 금요일(현지시간) 다우 +1.23%, S&amp;P500 +1.46%, 나스닥 +1.92%로 마감했고, 나스닥은 주간으로 +5.5% 올라 2026년 들어 네 번째로 큰 주간 상승폭을 기록했다. 그 결과 VIX는 전일 20.38에서 하루 만에 17.39(-14.67%)로 급락하며 '경계' 구간을 지나 '안정' 구간까지 단숨에 진입했다. 다만 랠리 내부에서는 균열도 나타났다 — 마이크론이 목요일 장마감 후 메모리 수요에 대한 보수적 코멘트를 내놓으며 금요일 마이크론 -6.22%, 샌디스크 -7.5%로 급락, 반도체 업종 내에서도 AI 칩(엔비디아·AMD·브로드컴)과 메모리(마이크론) 간 디커플링이 뚜렷했다. 국내 증시는 금요일 코스피가 전날(목) 2.26% 급등에 따른 차익실현 속에 사실상 보합(-0.06%)으로 마감했고, 코스닥은 0.47% 소폭 상승했다 — 오늘(토)은 정규 주말 휴장일로 거래가 없다. 이란의 유조선 공격이 이어지며 유가는 추가 상승했지만 금은 달러 반등에 소폭 되돌림을 보였다. 오늘은 간밤 반도체 랠리와 메모리 디커플링 테마에 맞춰 삼성전자·Broadcom(인기테마), 한국가스공사·General Mills(비인기업종) 4종목을 심층분석한다.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">세계 경제 주요 뉴스</div><div class="label-en">Global News</div></div>
+    <div class="news-item">
+      <strong>美 증시 3거래일 연속 상승 — 나스닥 주간 +5.5%로 2026년 네 번째 최대 주간 상승</strong>
+      <p>다우존스(+1.23%), S&amp;P500(+1.46%, 7,301.33), 나스닥(+1.92%, 24,888.18)이 금요일 모두 상승 마감하며 화요일 PPI發 급락 이후 3거래일 연속 랠리를 이어갔다. AP통신에 따르면 이번 주 나스닥은 +5.5% 올라 2026년 들어 5% 넘게 오른 네 번째 주간으로 기록됐고, S&amp;P500은 주간 +3.3%, 다우는 +1.2% 상승했다.</p>
+      <span class="src">AP News, Investopedia, Barron's 2026-12-18</span>
+    </div>
+    <div class="news-item">
+      <strong>VIX, 하루 만에 20.38→17.39로 급락 — '경계' 지나 '안정' 구간 진입</strong>
+      <p>CBOE 변동성지수(VIX)는 목요일 종가 20.38에서 금요일 17.39로 14.67% 급락했다. 52주 최고치(40.03, 11/20)와 비교하면 절반 이하 수준까지 내려온 것으로, 반도체 랠리를 축으로 시장의 공포 심리가 빠르게 해소되고 있음을 보여준다.</p>
+      <span class="src">CNBC 2026-12-19</span>
+    </div>
+    <div class="news-item">
+      <strong>마이크론 보수적 가이던스에 메모리주 급락 — 반도체 랠리 내 디커플링</strong>
+      <p>마이크론이 목요일 장마감 후 메모리 수요에 대해 신중한 코멘트를 내놓으면서 금요일 마이크론이 -6.22%, 샌디스크가 -7.5% 급락했다. TipRanks는 "마이크론·샌디스크·AMD·브로드컴 중 지금 사도 되는 AI 종목은 단 2개뿐"이라는 애널리스트 코멘트를 전하며, AI 칩(로직)과 메모리 간 온도차를 짚었다.</p>
+      <span class="src">TipRanks 2026-12-18</span>
+    </div>
+    <div class="news-item">
+      <strong>이란 유조선 공격 지속 — 금은 달러 반등에 되돌림, 유가는 견조</strong>
+      <p>로이터에 따르면 중동 유조선 공격 리스크가 이어지며 유가는 이번 주 상승 마감이 유력한 반면, 금은 달러가 21개월 최고치를 기록하며 되돌림(-1.53%)을 보였다. Kitco는 "Fed 추가 긴축 기대와 달러 강세가 금 가격 반등을 가로막고 있다"고 전했다.</p>
+      <span class="src">Reuters, Kitco 2026-12-18</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">증시 동향</div><div class="label-en">Markets</div></div>
+    <div class="tbl-wrap">
+      <table class="idx mono">
+        <thead><tr><th>지수</th><th>종가</th><th>등락</th><th class="plain">비고</th></tr></thead>
+        <tbody>
+          <tr><td>코스피</td><td>5,150.48</td><td class="chg down">-0.06%</td><td class="plain">12/18(금) 마감 — 오늘(토) 국내 증시 휴장. 개인-2,451 외국인-2,675 기관+4,440</td></tr>
+          <tr><td>코스닥</td><td>746.92</td><td class="chg up">+0.47%</td><td class="plain">12/18(금) 마감. 개인-1,537 외국인+797 기관+1,035</td></tr>
+          <tr><td>다우</td><td>49,574.63</td><td class="chg up">+1.23%</td><td class="plain">12/18(금) 마감 — 3거래일 연속 상승</td></tr>
+          <tr><td>S&amp;P500</td><td>7,301.33</td><td class="chg up">+1.46%</td><td class="plain">12/18(금) 마감, 주간 +3.3%</td></tr>
+          <tr><td>나스닥</td><td>24,888.18</td><td class="chg up">+1.92%</td><td class="plain">12/18(금) 마감, 주간 +5.5%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">오늘은 토요일로 국내 증시는 정규 휴장이며, 코스피·코스닥 수치는 전 거래일(금) 확정 마감치를 그대로 유지했다. 美 증시는 국내와 휴장일이 다르므로(금요일 정규장이 실제로 열렸음), 다우·S&amp;P500·나스닥은 금요일 실제 마감치로 새로 갱신했다 — 어제(12/18) 발행본에는 목요일 마감치만 반영돼 있었으므로 이 금요일 종가가 새 정보다. 다음 국내 개장일은 12/21(월)이다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">VIX 공포지수</div><div class="label-en">Fear &amp; Greed Signal</div></div>
+    <div class="vix-card vix-stable">
+      <div class="vix-top">
+        <span class="vix-light"></span>
+        <span class="vix-value mono">17.4</span>
+        <span class="vix-label">안정</span>
+      </div>
+      <p class="vix-msg">VIX 17.39(전일比 -2.99pt·-14.67%)로 시장 공포 지수가 안정적입니다.</p>
+      <p class="vix-note">VIX(변동성지수, CBOE Volatility Index)는 S&amp;P500 옵션 가격에 내재된 향후 30일간 예상 변동성을 수치화한 지표로, 흔히 "공포지수"라 불립니다. 수치가 높을수록 투자자들의 불안 심리가 크다는 뜻이며, 역사적으로 30을 넘는 극단적 수준은 시장이 단기 바닥을 형성하는 국면과 자주 맞물려 역발상 매수 신호로도 해석됩니다. 반대로 지나치게 낮은 수준은 시장의 과도한 낙관을 시사하기도 합니다. 화요일 25.40까지 치솟았던 VIX가 사흘 만에 17.39까지 급락한 것은, 반도체 랠리를 축으로 한 안도 심리가 매우 빠르게 확산되고 있음을 시사한다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">환율 · 원자재 · 금리</div><div class="label-en">Rates &amp; FX</div></div>
+    <dl class="stat-grid mono">
+      <div class="stat"><dt>원/달러 (오늘 06:48 KST, 주말 고시)</dt><dd>1,345.00원 (+0.24%)</dd></div>
+      <div class="stat"><dt>국제 금 (GLD, 12/18 마감)</dt><dd>$333.99 (-1.53%)</dd></div>
+      <div class="stat"><dt>WTI (USO, 12/18 마감)</dt><dd>$136.62 (+0.44%)</dd></div>
+    </dl>
+    <p style="font-size:14.5px;color:var(--ink-soft);margin-top:14px;">원/달러는 주말이라 국내 외환시장 거래량이 희박한 가운데 1,345원대로 고시됐다(주말 참고용 고시 — 거래량이 적어 월요일 재조정될 수 있음). 금은 달러 강세에 밀려 되돌림을 보였고, 유가는 중동 공급 리스크를 반영해 소폭 더 올랐다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">컨센서스 목표주가</div><div class="label-en">Analyst Consensus</div></div>
+    <p style="font-size:14.5px;color:var(--ink-soft);">※ 국내 종목은 FnGuide(comp.wisereport.co.kr) 컨센서스 페이지, 美 종목은 stockanalysis.com 애널리스트 컨센서스를 사용했다.</p>
+    <ul class="points" style="display:grid;gap:10px;margin-top:14px;">
+      <li style="padding-left:0;"><b>삼성전자</b> — 컨센서스 목표주가 460,000원(21개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>Broadcom</b> — 컨센서스 목표주가 $502.07(51명 애널리스트 평균, +28.39% 상승여력), 투자의견 Strong Buy.</li>
+      <li style="padding-left:0;"><b>한국가스공사</b> — 컨센서스 목표주가 50,000원(10개 기관 평균), 투자의견 4.00(Buy).</li>
+      <li style="padding-left:0;"><b>General Mills</b> — 컨센서스 목표주가 $33.77(20명 애널리스트 평균, +12.83% 상승여력), 투자의견 Hold.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">오늘의 관전 포인트 · 심층 분석 종목</div><div class="label-en">Stock Ledger · 4</div></div>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">삼성전자</span><span class="stock-code mono">005930</span></div>
+        <div class="stock-price mono">178,100원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/18 금 종가, -0.50%; 장마감 후 NXT 177,700원 -0.22%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 국내</span><span class="tag market">반도체·AI</span></div>
+      <p class="why"><b>선정 이유</b> — 간밤 美 AI 반도체 랠리와 직결되는 국내 메모리·파운드리 대장주로, Broadcom과 짝을 이루는 인기 테마로 선정했다. 다만 마이크론發 메모리 디커플링 리스크도 함께 짚는다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">1,041.2조원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR(2026E)</div><div class="v">3.93배 · 1.66배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">45.61%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">460,000원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 영업이익 980.3% 폭증, DS부문 HBM4 판매 확대와 2나노 AI/HPC 대형 고객사 파운드리 수주로 AI 반도체 슈퍼사이클이 본격화되고 있다(FnGuide)</li>
+        <li>21개 기관 평균 목표주가 460,000원으로 현재가 대비 158% 상승여력, 1년 수익률 +65.52%로 이미 강한 모멘텀을 유지 중이다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>최근 3개월 -31.76%로 조정폭이 컸고, 간밤 마이크론의 보수적 메모리 수요 코멘트로 메모리 업황 둔화 우려가 재점화될 수 있다 — iM(-22.9%)·삼성(-10%) 등 최근 목표가 하향 사례도 존재</li>
+        <li>PBR 2.78배(trailing)로 밸류에이션 부담, AI 투자 사이클 둔화 시그널 발생 시 변동성이 클 수 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적이나 메모리 디커플링 리스크 주시.</b> AI 반도체 슈퍼사이클 수혜는 유효하나, 마이크론發 메모리 수요 둔화 신호가 확산되는지 다음 주 초반 주가 흐름으로 확인이 필요하다.</div>
+    </article>
+
+    <article class="stock">
+      <div class="stock-head">
+        <div><span class="stock-name">Broadcom</span><span class="stock-code mono">NASDAQ:AVGO</span></div>
+        <div class="stock-price mono">$391.05<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/18 종가, +0.51%; 애프터마켓 $390.81 -0.06%)</span></div>
+      </div>
+      <div class="tags"><span class="tag pop">인기 테마 · 미국</span><span class="tag market">AI 반도체·네트워킹</span></div>
+      <p class="why"><b>선정 이유</b> — 삼성전자와 짝을 이루는 美 AI 반도체 핵심 종목으로, Wells Fargo·Bernstein이 2027년 최선호 반도체주로 꼽았고 SpaceX와의 커스텀 AI칩 개발설도 나왔다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$1.87T</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">42.00배 · 19.80배</div></div>
+        <div class="f"><div class="k">애널리스트</div><div class="v">Strong Buy(51명)</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">$502.07(+28.39%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>매출(ttm) +66.7%, 순이익 +96.6% 급증했고, AI ASIC·네트워킹 칩 수요 확대로 Wells Fargo·Bernstein이 2027년 반도체 최선호주로 지목했다</li>
+        <li>51명 애널리스트 평균 Strong Buy, SpaceX와 커스텀 AI칩 개발 협력설(머스크 본인은 부인)이 추가 성장 모멘텀 기대를 낳고 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>목요일 장마감 후 마이크론 실적 발표 영향으로 시간외 -1.66% 반납한 바 있어, 메모리 업황 둔화 우려가 반도체 전반으로 전이될 가능성을 배제할 수 없다</li>
+        <li>PER 42배로 밸류에이션 부담이 있고, 12/21(월) 배당락을 앞두고 있어 단기 변동성이 커질 수 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적.</b> AI ASIC·네트워킹 수요라는 구조적 성장 스토리는 유효하나, 메모리발 디커플링이 로직 반도체로 전이되는지 주시할 필요가 있다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">한국가스공사</span><span class="stock-code mono">036460</span></div>
+        <div class="stock-price mono">35,050원<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/18 금 종가, -3.31%; 전일(12/17) 종가 36,250원; 장마감 후 NXT 35,200원)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 국내</span><span class="tag market">가스·유틸리티</span></div>
+      <p class="why"><b>선정 이유</b> — 반도체 랠리 열풍과 정반대로 묵묵히 해외 자원개발·LNG 트레이딩으로 실적을 늘려온 국내 유일 천연가스 도매사업자다. General Mills와 짝을 이루는 '비인기' 유틸리티 테마로 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">3조 2,356억원</div></div>
+        <div class="f"><div class="k">PER(2026E) · PBR(2026E)</div><div class="v">2.22배 · 0.26배</div></div>
+        <div class="f"><div class="k">외국인지분율</div><div class="v">14.33%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v" style="color:var(--rise);">50,000원(4.00)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>2026년 3분기 누적 영업이익 +33.5%, 당기순이익 +113.8% 급증했다 — 하나증권은 "캐나다 LNG가 하드캐리"라며 해외 LNG 트레이딩 호조를 실적 개선 핵심 동력으로 꼽았다</li>
+        <li>PBR 0.26배(2026E)로 자산가치 대비 큰 폭 저평가 상태이며, 현금배당수익률 5.98%(2026E 추정)의 고배당 매력도 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>금요일 하루에만 -3.31% 급락했고 최근 1개월 수익률도 -8.72%로 변동성이 확대되고 있다</li>
+        <li>신한투자증권은 "해외사업 호조와 미수금 부담의 공존"을 지적했고, 발전용 천연가스 수요는 전력시장 원칙에 따라 연도별 변동이 큰 구조적 리스크가 있다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 긍정적(저평가 고배당주).</b> 해외 자원개발·LNG 트레이딩 호조에 따른 이익 급증과 저평가 매력은 뚜렷하나, 미수금 부담과 금요일 급락은 단기 변동성 요인으로 주시해야 한다.</div>
+    </article>
+
+    <article class="stock tag-nonpop">
+      <div class="stock-head">
+        <div><span class="stock-name">General Mills</span><span class="stock-code mono">NYSE:GIS</span></div>
+        <div class="stock-price mono">$29.93<span style="font-size:11px;color:var(--ink-faint);font-weight:600;"> (12/18 종가, -2.82%; 애프터마켓 $29.96 +0.10%)</span></div>
+      </div>
+      <div class="tags"><span class="tag nonpop">비인기 업종 · 미국</span><span class="tag market">식품·시리얼</span></div>
+      <p class="why"><b>선정 이유</b> — 한국가스공사와 짝을 이루는 美 대표 포장식품주로, AI 반도체 랠리에서 완전히 소외된 채 8거래일 연속 하락 중인 경기방어주의 현실을 보여주기 위해 선정했다.</p>
+      <div class="fin-grid mono">
+        <div class="f"><div class="k">시가총액</div><div class="v">$16.00B</div></div>
+        <div class="f"><div class="k">PER · Forward PER</div><div class="v">n/a · 10.43배</div></div>
+        <div class="f"><div class="k">배당수익률</div><div class="v">8.15%</div></div>
+        <div class="f"><div class="k">목표주가</div><div class="v">$33.77(+12.83%)</div></div>
+      </div>
+      <div class="subhead">투자 포인트</div>
+      <ul class="points pos">
+        <li>목요일 발표한 2분기(FY2027) 조정EPS $1.06로 컨센서스($0.94)를 큰 폭 상회했고, CFO는 실적발표에서 현 수준의 배당을 유지하겠다고 재확인했다</li>
+        <li>Forward PER 10.43배로 밸류에이션 부담이 적고, 배당수익률 8.15%의 매우 높은 인컴 매력이 있다</li>
+      </ul>
+      <div class="subhead">리스크</div>
+      <ul class="points risk">
+        <li>2분기 매출 -4%, 유기적 매출 -2%를 기록했고 8거래일 연속 주가가 하락 중이다 — Barron's는 "방어주로서의 지위 자체가 의문시된다"고 평가했다</li>
+        <li>레버리지 3.9배로 높은 수준이며, Piper Sandler는 배당 리스크를 거론하며 목표가를 $35→$34로 하향했다. 20명 애널리스트 컨센서스도 Hold에 그친다</li>
+      </ul>
+      <div class="verdict"><b>종합 의견: 중립적.</b> 높은 배당수익률과 낮은 밸류에이션은 매력적이나, 매출 감소세와 레버리지 부담으로 "방어주" 지위 자체가 흔들리고 있다는 점에 유의해야 한다.</div>
+    </article>
+
+    <p class="disclaimer">본 종목 분석은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 그 책임은 본인에게 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><div class="label-kr">다음 개장일 주목할 일정</div><div class="label-en">Calendar</div></div>
+    <ul class="cal">
+      <li><span class="when mono">12/21(월)</span><span>국내외 증시 정규 개장 — 美 증시 3거래일 연속 상승 모멘텀 지속 여부, 마이크론發 메모리 디커플링 확산 여부 주목</span></li>
+      <li><span class="when mono">12/21(월)</span><span>Broadcom(AVGO) 배당락일</span></li>
+      <li><span class="when mono">진행 중</span><span>이란의 유조선 공격 지속 여부와 WTI 추가 상승 압력</span></li>
+      <li><span class="when mono">12/25(금)</span><span>크리스마스 — 국내외 증시 휴장</span></li>
+    </ul>
+  </section>
+
+  <footer class="page-foot">
+    <span>Jw경제 · 2026-12-19</span>
+    <a href="../index.html">모아보기로 돌아가기</a>
+  </footer>
+
+</div>
+</body>
+</html>
